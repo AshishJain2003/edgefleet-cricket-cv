@@ -1,0 +1,49 @@
+sample,Striker,Non-Striker,Wicketkeeper,Umpire,extra_fp,note,reviewer
+0,ok,miss,ok,ok,,,visual_review
+1,ok,ok,ok,ok,,,visual_review
+2,ok,ok,ok,ok,,,visual_review
+3,ok,ok,ok,ok,,,visual_review
+4,ok,miss,ok,ok,,,visual_review
+5,ok,ok,ok,ok,,,visual_review
+6,ok,ok,ok,ok,,,visual_review
+7,ok,ok,ok,ok,,,visual_review
+8,ok,ok,ok,ok,,,visual_review
+9,ok,ok,ok,ok,,,visual_review
+10,ok,ok,ok,ok,,,visual_review
+11,ok,ok,ok,ok,,,visual_review
+12,miss,ok,ok,ok,Wicketkeeper,striker boxed as wicketkeeper (overlapping boxes),visual_review
+13,unk,unk,ok,miss,,"side-angle shot, batters running",visual_review
+14,ok,ok,ok,ok,,,visual_review
+15,ok,ok,ok,ok,,,visual_review
+16,ok,miss,ok,ok,,,visual_review
+17,ok,ok,ok,miss,,umpire not detected,visual_review
+18,ok,ok,ok,ok,,,visual_review
+19,ok,ok,ok,ok,,,visual_review
+20,ok,ok,ok,ok,,,visual_review
+21,ok,ok,ok,ok,,,visual_review
+22,ok,miss,ok,ok,,,visual_review
+23,ok,ok,ok,ok,,,visual_review
+24,ok,ok,ok,ok,,,visual_review
+25,ok,ok,ok,ok,,,visual_review
+26,ok,ok,ok,ok,,,visual_review
+27,ok,ok,ok,ok,,,visual_review
+28,ok,ok,ok,miss,,,visual_review
+29,ok,ok,ok,ok,,,visual_review
+30,unk,unk,na,miss,,"zoomed shot after the ball, batters running",visual_review
+31,ok,ok,ok,ok,,,visual_review
+32,ok,ok,ok,ok,,,visual_review
+33,miss,wrong,ok,miss,,umpire labelled non-striker,visual_review
+34,ok,ok,ok,ok,,,visual_review
+35,ok,miss,ok,miss,,,visual_review
+36,unk,unk,fp,ok,,close-up run-out misclassified as pitch view,visual_review
+37,ok,ok,ok,ok,,,visual_review
+38,ok,ok,ok,ok,,,visual_review
+39,ok,ok,ok,ok,,,visual_review
+40,ok,ok,ok,ok,Umpire,bowler labelled umpire,visual_review
+41,ok,ok,ok,ok,,,visual_review
+42,na,na,na,fp,,close-up misclassified as pitch view,visual_review
+43,ok,ok,ok,ok,,,visual_review
+44,ok,ok,ok,ok,,,visual_review
+45,ok,ok,ok,ok,,,visual_review
+46,ok,miss,ok,ok,,,visual_review
+47,na,na,na,na,,"close-up, no detections",visual_review

@@ -1,0 +1,43 @@
+video_id,group,kind,use,added_by,notes
+GArfA0-UVgo,m01_aus_ind_wc2015_sf,match_highlights,events+frames,user,AUS v IND WC2015 SF full highlights 24m
+URl9QdCwmmc,m02_ind_aus_iml2025,match_highlights,events+frames,user,IND v AUS International Masters League 21m
+uMMoV-ncHD8,m03_somerset_blast2025_final,match_highlights,events+frames,user,Vitality Blast 2025 final extended 22m
+yLpo5J7WyAU,m04_pakw_thaw_u19_2026,match_highlights,events+frames,user,PAK W U19 v THA W U19 Asia Cup 2026 22m
+lPdhXdSiBzY,m05_ban_ind_odi2022,match_highlights,events+frames,user,BAN v IND 2nd ODI 2022 21m
+5nOf9ectVSk,m06_eng_nz_odi2015_5th,match_highlights,events+frames,search,ENG v NZ 5th ODI 2015 extended 46m (ECB)
+FrARVyykkCU,m07_wi_eng_odi2019_4th,match_highlights,events+frames,search,WI v ENG 4th ODI 2019 highlights 49m
+7oA2t-PdINc,m08_banw_indw_t20i4,match_highlights,events+frames,search,BAN W v IND W 4th T20I extended 38m
+RsnAYW7owMY,c01_wides_compilation,compilation,events,user,biggest wides compilation (multi-match) 3.5m
+14kcL_n_CG4,c02_hastings_18ball_over,short_clip,events,user,18-ball over WCL2025 wides/no-balls
+LGkaEBKG7Sw,c03_psl7_legbye,short_clip,events,search,All leg bye PSL7 KK v MS 480p
+BSUvvP62K88,c04_legbye_signal,short_clip,events,search,leg bye signal 1080p
+Ato_9PMkyIk,c05_legbye,short_clip,excluded,search,leg bye 720p - VIDEO-GAME footage; excluded
+7QN4NOEoDUw,c06_lbw_v_4legbyes,short_clip,events,search,LBW decision v 4 leg byes
+Wc3Hmiqqd6k,c07_legbye_runout_chance,short_clip,events,search,leg bye and run out chance
+N3iC16G5e4k,c08_more_legbyes_than_runs,short_clip,events,search,player has more leg byes than runs (likely several leg byes)
+rR78_hQgoq4,c09_7legbyes_one_ball,short_clip,events,search,7 leg byes off 1 ball 480p
+NnIy1HX9nEY,c10_legbye,short_clip,events,search,leg bye 7s
+oaBPam7t3Fc,c11_legbye,short_clip,events,search,leg bye 30s
+ffX8MezX56Y,c12_legbye_helmet,explainer,events,user,leg-bye rule explainer with real clip (helmet)
+Nf-u5KxekMA,s01_umpire_signals_demo,signal_demo,signals_eval,user,umpire demonstrates all signals
+qgq0E1HiUH0,s02_bowden_legbye_signal,signal_demo,signals_eval,search,Billy Bowden leg bye signals
+wD02URPlrho,s03_umpire_legbye_style,signal_demo,signals_eval,search,umpire leg bye signal
+SGARrDOLD2E,w01_cpl_11ball_over,short_clip,events,search,CPL-style T20, 11-ball over with 5 wides [wide search; labels from scoreboard/umpire frames]
+2oMdRb6AoFc,w02_bbl_lee_5wides,short_clip,events,search,BBL Thunder, Brett Lee over with 5 wides [wide search; labels from scoreboard/umpire frames]
+AsqEhQLy5cg,w03_tuffey_worst_over,short_clip,events,search,NZ v AUS ODI, Tuffey over (wides + no-balls) 360p [wide search; labels from scoreboard/umpire frames]
+3jFTe0VAmH0,w04_srinath_wides_delhi1999,short_clip,events,search,IND v PAK Delhi Test 1999, Srinath wides [wide search; labels from scoreboard/umpire frames]
+EZf8F0SrrW4,w05_wi_pak_59extras_1988,short_clip,events,search,WI v PAK ODI Gabba 1988/89, 59 extras [wide search; labels from scoreboard/umpire frames]
+HOYf1akNS54,w06_bbl_gabba_final_over,short_clip,events,search,BBL Heat final over, Gabba [wide search; labels from scoreboard/umpire frames]
+WL_MN13h7EA,w07_harmison_wide_ashes2006,short_clip,events,search,AUS v ENG Gabba 2006, Harmison first-ball wide [wide search; labels from scoreboard/umpire frames]
+YZqJsS5RMvY,w08_srinath_huge_wide_aus,short_clip,events,search,AUS v IND, Srinath huge wide (From the Vault) [wide search; labels from scoreboard/umpire frames]
+luMABsYdznE,w09_sami_17ball_asiacup2004,short_clip,events,search,SL v PAK Asia Cup 2004, Sami 17-ball over [wide search; labels from scoreboard/umpire frames]
+mZtLJbC42e4,w10_cg_13ball_over,short_clip,events,search,C&G Trophy, 13-ball over 480p [wide search; labels from scoreboard/umpire frames]
+oafwl7Fst-0,w11_bbl_tremain_over,short_clip,events,search,BBL Renegades v Stars, Tremain over (5 wides) [wide search; labels from scoreboard/umpire frames]
+gZf1dIYCiRI,w12_nz_pak_shaheen_over,short_clip,events,search,NZ v PAK T20I 2020, Shaheen over (boundaries) [wide search; labels from scoreboard/umpire frames]
+pHI1u_clZAM,w13_arshdeep_13ball_indsa2025,short_clip,events,search,IND v SA 2nd T20I 2025, Arshdeep 13-ball over (news re-edit) [wide search; labels from scoreboard/umpire frames]
+9zerGnspFSk,w14_perry_12ball_wwc,short_clip,events,search,IND v AUS women's WC, Perry 12-ball over (news re-edit) [wide search; labels from scoreboard/umpire frames]
+jNnIDu9UJ2Q,w15_cpl2024_primus_over,short_clip,events,search,CPL 2024, Roshon Primus over (official CPL upload) [wide search round 2; labels from scoreboard/umpire frames]
+f9n08ulfOq0,w16_cpl2026_cornwall_first_over,short_clip,events,search,CPL 2026, Cornwall eventful first over (official CPL) [wide search round 2; labels from scoreboard/umpire frames]
+fNIFX-z_axQ,w17_t20wc2026_slpak_last_ball,short_clip,events,search,T20 WC 2026 SL v PAK last-ball wide controversy [wide search round 2; labels from scoreboard/umpire frames]
+A58qnHkaPSo,w18_maxwalker_wides_archive,short_clip,events,search,Archive: Max Walker over with wides and a no-ball [wide search round 2; labels from scoreboard/umpire frames]
+jbeRuAuVKFA,w19_ipl2023_siraj_5wides,short_clip,events,search,IPL 2023 RCB v MI, Siraj 5 wides (fan upload of broadcast) [wide search round 2; labels from scoreboard/umpire frames]

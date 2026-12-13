@@ -1,0 +1,29 @@
+{
+  "n_test_deliveries_with_ball_pass": 127,
+  "n_with_pitch_view_shot": 127,
+  "frac_with_ball_path": 0.9763779527559056,
+  "median_track_s": 0.84,
+  "median_ball_seen": 0.46551724137931033,
+  "by_label": {
+    "boundary": {
+      "n": 58,
+      "frac_with_ball_path": 0.9827586206896551,
+      "median_track_s": 0.8200000000000001
+    },
+    "leg_bye": {
+      "n": 1,
+      "frac_with_ball_path": 1.0,
+      "median_track_s": 0.6833333333333333
+    },
+    "no_event": {
+      "n": 52,
+      "frac_with_ball_path": 0.9807692307692307,
+      "median_track_s": 0.92
+    },
+    "wide": {
+      "n": 16,
+      "frac_with_ball_path": 0.9375,
+      "median_track_s": 0.55015
+    }
+  }
+}

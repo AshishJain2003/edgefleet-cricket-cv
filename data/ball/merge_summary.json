@@ -1,0 +1,59 @@
+{
+  "raw": 8208,
+  "kept": 5124,
+  "removed": {
+    "dup_train": 2271,
+    "dup_val": 813,
+    "test_match": 0
+  },
+  "test_videos_checked": [
+    "3jFTe0VAmH0",
+    "FrARVyykkCU",
+    "HOYf1akNS54",
+    "Wc3Hmiqqd6k",
+    "f9n08ulfOq0",
+    "gZf1dIYCiRI",
+    "jNnIDu9UJ2Q",
+    "luMABsYdznE",
+    "mZtLJbC42e4",
+    "oaBPam7t3Fc",
+    "qgq0E1HiUH0",
+    "wD02URPlrho",
+    "yLpo5J7WyAU"
+  ],
+  "test_frames_checked": 6095,
+  "per_source": {
+    "rf_cricket-ball-detection-f3j3k": {
+      "train": 2119,
+      "val": 59
+    },
+    "rf_cricket-oqrza": {
+      "train": 730,
+      "val": 34
+    },
+    "kg_cricket-ball-dataset-for-yolo": {
+      "train": 1276,
+      "val": 2
+    },
+    "rf_cricket-ball-detection-daqbq": {
+      "train": 515,
+      "val": 24
+    },
+    "rf_cricket-ball-detection-8uv1o": {
+      "train": 208,
+      "val": 53
+    },
+    "rf_cricket-ball-detection-cu0z5": {
+      "train": 85,
+      "val": 0
+    },
+    "rf_cricket-ball-detection-v8zic": {
+      "train": 19,
+      "val": 0
+    }
+  },
+  "train": 4952,
+  "val": 172,
+  "val_broadcast": 93,
+  "negatives": 353
+}

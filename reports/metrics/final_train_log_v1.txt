@@ -1,0 +1,36 @@
+chosen: {'model': 'hgb', 'feats': 'struct', 'depth': 2}
+temperature T=1.12; CV ECE before=0.040 after=0.038
+              precision    recall  f1-score   support
+
+        wide       0.22      0.25      0.24        52
+     leg_bye       0.08      0.17      0.11         6
+    boundary       0.71      0.77      0.74       253
+    no_event       0.74      0.67      0.70       324
+
+    accuracy                           0.67       635
+   macro avg       0.44      0.46      0.45       635
+weighted avg       0.68      0.67      0.68       635
+
+CV by source: {np.str_('hf'): {'n': 258, 'accuracy': 0.7635658914728682, 'macro_f1': 0.7290655472473654}, np.str_('kw'): {'n': 113, 'accuracy': 0.5221238938053098, 'macro_f1': 0.46189651439705565}, np.str_('lc'): {'n': 120, 'accuracy': 0.7583333333333333, 'macro_f1': 0.5793758480325645}, np.str_('own'): {'n': 144, 'accuracy': 0.5486111111111112, 'macro_f1': 0.44957357457357455}}
+overfitting checks: {'train_macro_f1': 0.8361755552288682, 'cv_macro_f1': 0.4483705129470602, 'gap': 0.387805042281808, 'permutation_null_mean': 0.24143121543085938, 'permutation_null_p95': 0.26404081203719415, 'permutation_p_value': 0.047619047619047616, 'n_permutations': 20}
+
+TEST (held-out matches):
+              precision    recall  f1-score   support
+
+        wide       0.00      0.00      0.00         1
+     leg_bye       0.00      0.00      0.00         1
+    boundary       0.66      0.86      0.74        49
+    no_event       0.65      0.38      0.48        39
+
+    accuracy                           0.63        90
+   macro avg       0.33      0.31      0.31        90
+weighted avg       0.64      0.63      0.61        90
+
+confusion rows=gt cols=pred ['wide', 'leg_bye', 'boundary', 'no_event']
+[[ 0  0  0  1]
+ [ 0  0  1  0]
+ [ 0  0 42  7]
+ [ 3  0 21 15]]
+majority-class macroF1=0.151  rules macroF1=0.323
+ablation (test macroF1): {'struct': 0.30680844990008566, 'clip': 0.28868686868686866, 'all': 0.28871681415929207}
+saved weights/event_model.joblib and reports/metrics/event_classifier.json

@@ -1,0 +1,13 @@
+{
+  "id": "ashishjain941/edgefleet-cricket-analyze",
+  "title": "edgefleet-cricket-analyze",
+  "code_file": "analyze_clips.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_internet": true,
+  "dataset_sources": ["ashishjain941/edgefleet-cricket-clips"],
+  "competition_sources": [],
+  "kernel_sources": ["ashishjain941/edgefleet-cricket-detector"]
+}

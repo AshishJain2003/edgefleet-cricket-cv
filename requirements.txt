@@ -1,0 +1,20 @@
+# runtime + training (pinned; full environment in requirements.lock.txt)
+torch==2.15.0
+torchvision==0.29.2
+ultralytics==8.4.234
+open-clip-torch==4.3.0
+scikit-learn==1.10.0
+scipy==1.18.1
+numpy==2.5.5
+pandas==3.1.2
+pyarrow==26.0.1
+opencv-python==5.1.0.95
+imageio-ffmpeg==0.8.2
+imagehash==4.3.2
+pyyaml==6.0.4
+pillow==13.0.0
+joblib==1.6.0
+yt-dlp==2026.12.6
+kaggle==2.2.5
+lap>=0.5.12
+pytest

@@ -1,0 +1,43 @@
+group,split,reason
+m01_aus_ind_wc2015_sf,train,used for view-classifier labels
+m02_ind_aus_iml2025,train,
+m03_somerset_blast2025_final,train,
+m04_pakw_thaw_u19_2026,test,held-out match (different broadcaster; women's U19)
+m05_ban_ind_odi2022,train,
+m06_eng_nz_odi2015_5th,train,
+m07_wi_eng_odi2019_4th,test,held-out match (different broadcaster)
+m08_banw_indw_t20i4,train,
+c01_wides_compilation,train,multi-match compilation: cannot be grouped by match -> train only
+c02_hastings_18ball_over,train,
+c03_psl7_legbye,train,
+c04_legbye_signal,train,
+c05_legbye,excluded,video-game footage (not real cricket) - found in demo review; removed from all sets
+c06_lbw_v_4legbyes,train,
+c07_legbye_runout_chance,test,held-out leg-bye clip
+c08_more_legbyes_than_runs,train,
+c09_7legbyes_one_ball,train,
+c10_legbye,train,
+c11_legbye,test,held-out leg-bye clip
+c12_legbye_helmet,train,
+s01_umpire_signals_demo,dev,used to develop/tune pose-signal rules (not for evaluation)
+s02_bowden_legbye_signal,test,signal-rule evaluation
+s03_umpire_legbye_style,test,signal-rule evaluation
+w01_cpl_11ball_over,train,wide-search source; split by md5(video_id)%3==0 -> test (rule fixed before labelling)
+w02_bbl_lee_5wides,train,wide-search source; split by md5(video_id)%3==0 -> test (rule fixed before labelling)
+w03_tuffey_worst_over,train,wide-search source; split by md5(video_id)%3==0 -> test (rule fixed before labelling)
+w04_srinath_wides_delhi1999,test,wide-search source; split by md5(video_id)%3==0 -> test (rule fixed before labelling)
+w05_wi_pak_59extras_1988,train,wide-search source; split by md5(video_id)%3==0 -> test (rule fixed before labelling)
+w06_bbl_gabba_final_over,test,wide-search source; split by md5(video_id)%3==0 -> test (rule fixed before labelling)
+w07_harmison_wide_ashes2006,train,wide-search source; split by md5(video_id)%3==0 -> test (rule fixed before labelling)
+w08_srinath_huge_wide_aus,train,wide-search source; split by md5(video_id)%3==0 -> test (rule fixed before labelling)
+w09_sami_17ball_asiacup2004,test,wide-search source; split by md5(video_id)%3==0 -> test (rule fixed before labelling)
+w10_cg_13ball_over,test,wide-search source; split by md5(video_id)%3==0 -> test (rule fixed before labelling)
+w11_bbl_tremain_over,train,wide-search source; split by md5(video_id)%3==0 -> test (rule fixed before labelling)
+w12_nz_pak_shaheen_over,test,wide-search source; split by md5(video_id)%3==0 -> test (rule fixed before labelling)
+w13_arshdeep_13ball_indsa2025,excluded,news re-edit (split-screen composites + studio): not broadcast framing - excluded on format before labelling
+w14_perry_12ball_wwc,excluded,news slideshow (looping crossfaded clips; no deliveries) - excluded on format
+w15_cpl2024_primus_over,test,wide-search source; split by md5(video_id)%3==0 -> test (rule fixed before labelling)
+w16_cpl2026_cornwall_first_over,test,wide-search source; split by md5(video_id)%3==0 -> test (rule fixed before labelling)
+w17_t20wc2026_slpak_last_ball,excluded,edited slow-motion controversy montage (not continuous broadcast) - excluded on format
+w18_maxwalker_wides_archive,train,wide-search source; split by md5(video_id)%3==0 -> test (rule fixed before labelling)
+w19_ipl2023_siraj_5wides,excluded,fan montage of photos and close-ups (no deliveries) - excluded on format

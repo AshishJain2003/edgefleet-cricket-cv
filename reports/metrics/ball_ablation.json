@@ -1,0 +1,70 @@
+{
+  "config": {
+    "model": "hgb",
+    "feats": "struct",
+    "depth": 2
+  },
+  "n_train": 667,
+  "n_groups": 34,
+  "variants": {
+    "with_ball": {
+      "macro_f1_per_seed": [
+        0.5181186145963901,
+        0.5180237660426253,
+        0.510130008082712
+      ],
+      "accuracy_per_seed": [
+        0.6911544227886057,
+        0.6986506746626686,
+        0.6836581709145427
+      ],
+      "per_class_f1_seed0": {
+        "wide": 0.497,
+        "leg_bye": 0.125,
+        "boundary": 0.745,
+        "no_event": 0.706
+      },
+      "macro_f1_3class_per_seed": [
+        0.6491581527951868,
+        0.6536613176864634,
+        0.638506677443616
+      ]
+    },
+    "without_ball": {
+      "macro_f1_per_seed": [
+        0.46889082356470346,
+        0.5040110229955684,
+        0.4653657663557149
+      ],
+      "accuracy_per_seed": [
+        0.6731634182908546,
+        0.6776611694152923,
+        0.6671664167916042
+      ],
+      "per_class_f1_seed0": {
+        "wide": 0.45,
+        "leg_bye": 0.0,
+        "boundary": 0.736,
+        "no_event": 0.689
+      },
+      "macro_f1_3class_per_seed": [
+        0.6251877647529379,
+        0.6327990110529148,
+        0.6204876884742866
+      ]
+    }
+  },
+  "macro_f1_diff_mean": 0.03600159193524688,
+  "bootstrap_95ci": [
+    0.004385035848326534,
+    0.09743011381782148
+  ],
+  "bootstrap_p_diff_le_0": 0.0075,
+  "macro_f1_3class_diff_mean": 0.020950561215042313,
+  "bootstrap_3class_95ci": [
+    0.00044068355543483797,
+    0.06008556133451075
+  ],
+  "bootstrap_3class_p_diff_le_0": 0.0225,
+  "note": "paired grouped-CV comparison on TRAIN only; test untouched"
+}

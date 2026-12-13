@@ -1,0 +1,16 @@
+{
+  "id": "ashishjain941/edgefleet-cricket-l14",
+  "title": "edgefleet-cricket-l14",
+  "code_file": "l14_embed.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_internet": true,
+  "dataset_sources": ["ashishjain941/edgefleet-cricket-clips", "ashishjain941/edgefleet-cricket-clips2",
+                      "ashishjain941/edgefleet-cricket-clips5", "ashishjain941/edgefleet-cricket-clips6",
+                      "ashishjain941/edgefleet-cricket-clips8", "ashishjain941/edgefleet-cricket-clips9",
+                      "ashishjain941/edgefleet-ball-demos"],
+  "competition_sources": [],
+  "kernel_sources": []
+}

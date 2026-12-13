@@ -1,0 +1,53 @@
+{
+  "split_integrity": {
+    "own_clips": 325,
+    "public_clips": 491,
+    "own_split_mismatches": [],
+    "public_clips_not_train": [],
+    "groups_in_train_and_test": [],
+    "test_sources": [
+      "3jFTe0VAmH0",
+      "FrARVyykkCU",
+      "HOYf1akNS54",
+      "Wc3Hmiqqd6k",
+      "f9n08ulfOq0",
+      "jNnIDu9UJ2Q",
+      "luMABsYdznE",
+      "mZtLJbC42e4",
+      "yLpo5J7WyAU"
+    ]
+  },
+  "test_vs_train_clips": {
+    "test_clips": 139,
+    "train_clips": 676,
+    "hamming": 6,
+    "duplicate_pairs": [],
+    "pairs_with_one_similar_frame": "3",
+    "one_similar_frame_pairs": [
+      [
+        "HOYf1akNS54__p002",
+        "oafwl7Fst-0__p006"
+      ],
+      [
+        "HOYf1akNS54__p002",
+        "oafwl7Fst-0__p008"
+      ],
+      [
+        "HOYf1akNS54__p002",
+        "oafwl7Fst-0__p021"
+      ]
+    ]
+  },
+  "detector_images_vs_test_footage": {
+    "detector_images": 3394,
+    "ball_detector_images": 5124,
+    "test_frames_checked": 2892,
+    "hamming": 6,
+    "matches": []
+  },
+  "components": {
+    "view_labels_from_test": [],
+    "demo_sources_not_test": []
+  },
+  "passed": true
+}

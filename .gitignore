@@ -1,0 +1,33 @@
+# environment / secrets
+.venv/
+.env
+__pycache__/
+*.pyc
+.DS_Store
+.pytest_cache/
+
+# large or re-downloadable data (see data/SOURCES.md and scripts/fetch_videos.sh)
+data/raw/
+data/clips/*
+!data/clips/*.csv
+data/frames/
+data/public/
+data/det/
+cache/
+runs/
+*.tmp.avi
+
+# auto-downloaded pretrained weights
+yolo26*.pt
+yolo11*.pt
+
+# private working files (not part of the submission)
+edgefleet_ai_test_kit.pdf
+PLAN.md
+links.txt
+data/clips_stage*/
+data/ball/images/
+data/ball/labels/
+data/public/ball/
+data/ball_stage/
+data/ball_demos_stage/

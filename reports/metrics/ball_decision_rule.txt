@@ -1,0 +1,9 @@
+Written 2026-12-13 02:10 IST, before any outcome-model run with ball features.
+
+Rule for using the ball_* features in the final outcome model:
+1. Run grouped CV on the TRAIN split only (same protocol: StratifiedGroupKFold by match/source,
+   3 seeds, simplest config within 1 SE), once with and once without the ball_* features
+   (train/train_event_clf.py --cv-only [--no-ball]).
+2. Keep the ball features only if CV macro-F1 of the chosen config with ball > without ball.
+3. The held-out test set is then evaluated once with the chosen variant. The other variant's
+   test score may be reported as an ablation, but it is never used to choose.

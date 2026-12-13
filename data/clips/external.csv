@@ -1,0 +1,372 @@
+clip_id,video_id,group,split,proposal_id,src_start_frame,src_end_frame,src_fps,label,sublabel,tag
+ext_hf__video040,ext_hf,hf_NZ-PAK,train,,0,421,59.94,no_event,,hf:wicket
+ext_hf__video157,ext_hf,hf_AUS-ENG,train,,0,151,25.0,no_event,,hf:wicket
+ext_hf__video088,ext_hf,hf_SL-WI,train,,0,150,25.0,boundary,four,hf:4 runs
+ext_hf__video198,ext_hf,hf_PAK-ZIM,train,,0,151,25.0,boundary,four,hf:4 runs
+ext_hf__video206,ext_hf,hf_PAK-ZIM,train,,0,251,25.0,boundary,four,hf:4 runs
+ext_hf__video143,ext_hf,hf_AUS-ENG,train,,0,426,25.0,boundary,six,hf:6 runs
+ext_hf__video074,ext_hf,hf_SL-WI,train,,0,125,25.0,boundary,four,hf:4 runs
+ext_hf__video147,ext_hf,hf_AUS-ENG,train,,0,351,25.0,no_event,,hf:wicket
+ext_hf__video076,ext_hf,hf_SL-WI,train,,0,150,25.0,no_event,,hf:wicket
+ext_hf__video202,ext_hf,hf_PAK-ZIM,train,,0,201,25.0,boundary,four,hf:4 runs
+ext_hf__video131,ext_hf,hf_SL-WI,train,,0,250,25.0,boundary,four,hf:4 runs
+ext_hf__video199,ext_hf,hf_PAK-ZIM,train,,0,201,25.0,no_event,,hf:wicket
+ext_hf__video063,ext_hf,hf_NZ-PAK,train,,0,360,59.94,boundary,four,hf:4 runs
+ext_hf__video060,ext_hf,hf_NZ-PAK,train,,0,721,59.94,no_event,,hf:wicket
+ext_hf__video217,ext_hf,hf_PAK-ZIM,train,,0,176,25.0,boundary,six,hf:6 runs
+ext_hf__video043,ext_hf,hf_NZ-PAK,train,,0,361,59.94,no_event,,hf:wicket
+ext_hf__video161,ext_hf,hf_AUS-ENG,train,,0,201,25.0,no_event,,hf:wicket
+ext_hf__video001,ext_hf,hf_IND-SA,train,,0,150,25.0,no_event,,hf:wicket
+ext_hf__video252,ext_hf,hf_IND-SA,train,,0,150,25.0,boundary,six,hf:6 runs
+ext_hf__video117,ext_hf,hf_SL-WI,train,,0,150,25.0,boundary,four,hf:4 runs
+ext_hf__video149,ext_hf,hf_AUS-ENG,train,,0,220,25.0,boundary,six,hf:6 runs
+ext_hf__video014,ext_hf,hf_IND-SA,train,,0,200,25.0,no_event,,hf:2 runs
+ext_hf__video241,ext_hf,hf_IND-SA,train,,0,275,25.0,boundary,six,hf:6 runs
+ext_hf__video204,ext_hf,hf_PAK-ZIM,train,,0,201,25.0,boundary,six,hf:6 runs
+ext_hf__video160,ext_hf,hf_AUS-ENG,train,,0,276,25.0,no_event,,hf:wicket
+ext_hf__video015,ext_hf,hf_IND-SA,train,,0,100,25.0,boundary,six,hf:6 runs
+ext_hf__video178,ext_hf,hf_AUS-ENG,train,,0,126,25.0,no_event,,hf:wicket
+ext_hf__video176,ext_hf,hf_AUS-ENG,train,,0,176,25.0,boundary,six,hf:6 runs
+ext_hf__video046,ext_hf,hf_NZ-PAK,train,,0,360,59.94,boundary,six,hf:6 runs
+ext_hf__video153,ext_hf,hf_AUS-ENG,train,,0,176,25.0,boundary,six,hf:6 runs
+ext_hf__video049,ext_hf,hf_NZ-PAK,train,,0,421,59.94,boundary,four,hf:4 runs
+ext_hf__video195,ext_hf,hf_PAK-ZIM,train,,0,176,25.0,boundary,four,hf:4 runs
+ext_hf__video201,ext_hf,hf_PAK-ZIM,train,,0,119,25.0,no_event,,hf:wicket
+ext_hf__video100,ext_hf,hf_PAK-ZIM,train,,0,251,25.0,boundary,four,hf:4 runs
+ext_hf__video215,ext_hf,hf_PAK-ZIM,train,,0,101,25.0,boundary,four,hf:4 runs
+ext_hf__video213,ext_hf,hf_PAK-ZIM,train,,0,226,25.0,boundary,four,hf:4 runs
+ext_hf__video141,ext_hf,hf_AUS-ENG,train,,0,326,25.0,boundary,four,hf:4 runs
+ext_hf__video139,ext_hf,hf_AUS-ENG,train,,0,276,25.0,boundary,four,hf:4 runs
+ext_hf__video165,ext_hf,hf_AUS-ENG,train,,0,151,25.0,no_event,,hf:wicket
+ext_hf__video016,ext_hf,hf_IND-SA,train,,0,175,25.0,no_event,,hf:1 run
+ext_hf__video137,ext_hf,hf_AUS-ENG,train,,0,276,25.0,boundary,four,hf:4 runs
+ext_hf__video036,ext_hf,hf_NZ-PAK,train,,0,540,59.94,boundary,four,hf:4 runs
+ext_hf__video006,ext_hf,hf_IND-SA,train,,0,100,25.0,boundary,four,hf:4 runs
+ext_hf__video135,ext_hf,hf_SL-WI,train,,0,225,25.0,boundary,four,hf:4 runs
+ext_hf__video180,ext_hf,hf_AUS-ENG,train,,0,251,25.0,boundary,six,hf:6 runs
+ext_hf__video114,ext_hf,hf_SL-WI,train,,0,200,25.0,boundary,six,hf:6 runs
+ext_hf__video059,ext_hf,hf_NZ-PAK,train,,0,541,59.94,boundary,four,hf:4 runs
+ext_hf__video116,ext_hf,hf_SL-WI,train,,0,325,25.0,boundary,four,hf:4 runs
+ext_hf__video118,ext_hf,hf_SL-WI,train,,0,275,25.0,boundary,four,hf:4 runs
+ext_hf__video216,ext_hf,hf_PAK-ZIM,train,,0,126,25.0,boundary,four,hf:4 runs
+ext_hf__video140,ext_hf,hf_AUS-ENG,train,,0,276,25.0,boundary,four,hf:4 runs
+ext_hf__video154,ext_hf,hf_AUS-ENG,train,,0,226,25.0,no_event,,hf:wicket
+ext_hf__video062,ext_hf,hf_NZ-PAK,train,,0,781,59.94,no_event,,hf:2 runs
+ext_hf__video010,ext_hf,hf_IND-SA,train,,0,100,25.0,boundary,four,hf:4 runs
+ext_hf__video237,ext_hf,hf_IND-SA,train,,0,175,25.0,boundary,six,hf:6 runs
+ext_hf__video093,ext_hf,hf_SL-WI,train,,0,175,25.0,boundary,four,hf:4 runs
+ext_hf__video130,ext_hf,hf_SL-WI,train,,0,225,25.0,boundary,four,hf:4 runs
+ext_hf__video007,ext_hf,hf_IND-SA,train,,0,100,25.0,boundary,six,hf:6 runs
+ext_hf__video101,ext_hf,hf_PAK-ZIM,train,,0,176,25.0,boundary,four,hf:4 runs
+ext_hf__video177,ext_hf,hf_AUS-ENG,train,,0,126,25.0,boundary,four,hf:4 runs
+ext_hf__video121,ext_hf,hf_SL-WI,train,,0,175,25.0,boundary,six,hf:6 runs
+ext_hf__video205,ext_hf,hf_PAK-ZIM,train,,0,76,25.0,no_event,,hf:dot ball
+ext_hf__video039,ext_hf,hf_NZ-PAK,train,,0,540,59.94,no_event,,hf:1 run
+ext_hf__video212,ext_hf,hf_PAK-ZIM,train,,0,201,25.0,no_event,,hf:wicket
+ext_hf__video003,ext_hf,hf_IND-SA,train,,0,150,25.0,boundary,four,hf:4 runs
+ext_hf__video004,ext_hf,hf_IND-SA,train,,0,175,25.0,boundary,four,hf:4 runs
+ext_hf__video077,ext_hf,hf_SL-WI,train,,0,150,25.0,no_event,,hf:dot ball
+ext_hf__video142,ext_hf,hf_AUS-ENG,train,,0,301,25.0,no_event,,hf:wicket
+ext_hf__video070,ext_hf,hf_SL-WI,train,,0,100,25.0,no_event,,hf:dot ball
+ext_hf__video107,ext_hf,hf_PAK-ZIM,train,,0,201,25.0,boundary,four,hf:4 runs
+ext_hf__video225,ext_hf,hf_IND-SA,train,,0,175,25.0,boundary,four,hf:4 runs
+ext_hf__video251,ext_hf,hf_IND-SA,train,,0,150,25.0,boundary,six,hf:6 runs
+ext_hf__video132,ext_hf,hf_SL-WI,train,,0,200,25.0,boundary,four,hf:4 runs
+ext_hf__video005,ext_hf,hf_IND-SA,train,,0,125,25.0,boundary,four,hf:4 runs
+ext_hf__video136,ext_hf,hf_AUS-ENG,train,,0,198,25.0,boundary,four,hf:4 runs
+ext_hf__video208,ext_hf,hf_PAK-ZIM,train,,0,176,25.0,boundary,four,hf:4 runs
+ext_hf__video171,ext_hf,hf_AUS-ENG,train,,0,151,25.0,boundary,four,hf:4 runs
+ext_hf__video110,ext_hf,hf_PAK-ZIM,train,,0,201,25.0,boundary,four,hf:4 runs
+ext_hf__video112,ext_hf,hf_SL-WI,train,,0,275,25.0,boundary,four,hf:4 runs
+ext_hf__video052,ext_hf,hf_NZ-PAK,train,,0,361,59.94,boundary,four,hf:4 runs
+ext_hf__video009,ext_hf,hf_IND-SA,train,,0,100,25.0,boundary,four,hf:4 runs
+ext_hf__video073,ext_hf,hf_SL-WI,train,,0,150,25.0,boundary,four,hf:4 runs
+ext_hf__video151,ext_hf,hf_AUS-ENG,train,,0,126,25.0,boundary,six,hf:6 runs
+ext_hf__video013,ext_hf,hf_IND-SA,train,,0,100,25.0,boundary,four,hf:4 runs
+ext_hf__video187,ext_hf,hf_AUS-ENG,train,,0,226,25.0,boundary,four,hf:4 runs
+ext_hf__video125,ext_hf,hf_SL-WI,train,,0,175,25.0,boundary,six,hf:6 runs
+ext_hf__video159,ext_hf,hf_AUS-ENG,train,,0,226,25.0,boundary,four,hf:4 runs
+ext_hf__video089,ext_hf,hf_SL-WI,train,,0,200,25.0,no_event,,hf:dot ball
+ext_hf__video184,ext_hf,hf_AUS-ENG,train,,0,326,25.0,boundary,six,hf:6 runs
+ext_hf__video042,ext_hf,hf_NZ-PAK,train,,0,421,59.94,no_event,,hf:wicket
+ext_hf__video158,ext_hf,hf_AUS-ENG,train,,0,201,25.0,boundary,six,hf:6 runs
+ext_hf__video082,ext_hf,hf_SL-WI,train,,0,200,25.0,boundary,six,hf:6 runs
+ext_hf__video018,ext_hf,hf_IND-SA,train,,0,125,25.0,boundary,six,hf:6 runs
+ext_hf__video104,ext_hf,hf_PAK-ZIM,train,,0,201,25.0,boundary,six,hf:6 runs
+ext_hf__video156,ext_hf,hf_AUS-ENG,train,,0,201,25.0,no_event,,hf:wicket
+ext_hf__video218,ext_hf,hf_PAK-ZIM,train,,0,201,25.0,boundary,six,hf:6 runs
+ext_hf__video044,ext_hf,hf_NZ-PAK,train,,0,421,59.94,boundary,six,hf:6 runs
+ext_hf__video056,ext_hf,hf_NZ-PAK,train,,0,540,59.94,boundary,six,hf:6 runs
+ext_hf__video087,ext_hf,hf_SL-WI,train,,0,150,25.0,boundary,six,hf:6 runs
+ext_hf__video106,ext_hf,hf_PAK-ZIM,train,,0,201,25.0,boundary,four,hf:4 runs
+ext_hf__video029,ext_hf,hf_IND-SA,train,,0,150,25.0,boundary,six,hf:6 runs
+ext_hf__video183,ext_hf,hf_AUS-ENG,train,,0,201,25.0,boundary,six,hf:6 runs
+ext_hf__video223,ext_hf,hf_PAK-ZIM,train,,0,301,25.0,no_event,,hf:2 runs
+ext_hf__video196,ext_hf,hf_PAK-ZIM,train,,0,251,25.0,no_event,,hf:wicket
+ext_hf__video055,ext_hf,hf_NZ-PAK,train,,0,361,59.94,boundary,six,hf:6 runs
+ext_hf__video012,ext_hf,hf_IND-SA,train,,0,100,25.0,boundary,six,hf:6 runs
+ext_hf__video222,ext_hf,hf_PAK-ZIM,train,,0,151,25.0,boundary,six,hf:6 runs
+ext_hf__video188,ext_hf,hf_AUS-ENG,train,,0,226,25.0,boundary,six,hf:6 runs
+ext_hf__video034,ext_hf,hf_NZ-PAK,train,,0,720,59.94,boundary,six,hf:6 runs
+ext_hf__video081,ext_hf,hf_SL-WI,train,,0,225,25.0,boundary,six,hf:6 runs
+ext_hf__video086,ext_hf,hf_SL-WI,train,,0,112,25.0,boundary,six,hf:6 runs
+ext_hf__video064,ext_hf,hf_NZ-PAK,train,,0,540,59.94,no_event,,hf:wicket
+ext_hf__video219,ext_hf,hf_PAK-ZIM,train,,0,126,25.0,boundary,four,hf:4 runs
+ext_hf__video091,ext_hf,hf_SL-WI,train,,0,250,25.0,boundary,six,hf:6 runs
+ext_hf__video066,ext_hf,hf_NZ-PAK,train,,0,421,59.94,no_event,,hf:wicket
+ext_hf__video028,ext_hf,hf_IND-SA,train,,0,150,25.0,boundary,six,hf:6 runs
+ext_hf__video095,ext_hf,hf_SL-WI,train,,0,125,25.0,no_event,,hf:wicket
+ext_hf__video254,ext_hf,hf_IND-SA,train,,0,250,25.0,boundary,six,hf:6 runs
+ext_hf__video023,ext_hf,hf_IND-SA,train,,0,125,25.0,boundary,six,hf:6 runs
+ext_hf__video189,ext_hf,hf_AUS-ENG,train,,0,276,25.0,boundary,four,hf:4 runs
+ext_hf__video026,ext_hf,hf_IND-SA,train,,0,125,25.0,boundary,four,hf:4 runs
+ext_hf__video134,ext_hf,hf_SL-WI,train,,0,225,25.0,boundary,four,hf:4 runs
+ext_hf__video096,ext_hf,hf_SL-WI,train,,0,274,25.0,no_event,,hf:2 runs
+ext_hf__video203,ext_hf,hf_PAK-ZIM,train,,0,176,25.0,boundary,four,hf:4 runs
+ext_hf__video209,ext_hf,hf_PAK-ZIM,train,,0,301,25.0,boundary,six,hf:6 runs
+ext_hf__video172,ext_hf,hf_AUS-ENG,train,,0,176,25.0,boundary,six,hf:6 runs
+ext_hf__video249,ext_hf,hf_IND-SA,train,,0,300,25.0,boundary,six,hf:6 runs
+ext_hf__video129,ext_hf,hf_SL-WI,train,,0,200,25.0,no_event,,hf:1 run
+ext_hf__video239,ext_hf,hf_IND-SA,train,,0,100,25.0,boundary,four,hf:4 runs
+ext_hf__video253,ext_hf,hf_IND-SA,train,,0,225,25.0,boundary,four,hf:4 runs
+ext_hf__video169,ext_hf,hf_AUS-ENG,train,,0,151,25.0,boundary,six,hf:6 runs
+ext_hf__video229,ext_hf,hf_IND-SA,train,,0,175,25.0,boundary,six,hf:6 runs
+ext_hf__video037,ext_hf,hf_NZ-PAK,train,,0,480,59.94,boundary,four,hf:4 runs
+ext_hf__video092,ext_hf,hf_SL-WI,train,,0,225,25.0,no_event,,hf:wicket
+ext_hf__video211,ext_hf,hf_PAK-ZIM,train,,0,226,25.0,no_event,,hf:wicket
+ext_hf__video128,ext_hf,hf_SL-WI,train,,0,200,25.0,boundary,four,hf:4 runs
+ext_hf__video050,ext_hf,hf_NZ-PAK,train,,0,420,59.94,boundary,four,hf:4 runs
+ext_hf__video235,ext_hf,hf_IND-SA,train,,0,175,25.0,boundary,six,hf:6 runs
+ext_hf__video257,ext_hf,hf_IND-SA,train,,0,250,25.0,boundary,four,hf:4 runs
+ext_hf__video200,ext_hf,hf_PAK-ZIM,train,,0,251,25.0,no_event,,hf:wicket
+ext_hf__video058,ext_hf,hf_NZ-PAK,train,,0,361,59.94,boundary,four,hf:4 runs
+ext_hf__video119,ext_hf,hf_SL-WI,train,,0,350,25.0,boundary,four,hf:4 runs
+ext_hf__video190,ext_hf,hf_AUS-ENG,train,,0,251,25.0,boundary,four,hf:4 runs
+ext_hf__video080,ext_hf,hf_SL-WI,train,,0,150,25.0,no_event,,hf:wicket
+ext_hf__video255,ext_hf,hf_IND-SA,train,,0,250,25.0,no_event,,hf:wicket
+ext_hf__video163,ext_hf,hf_AUS-ENG,train,,0,151,25.0,boundary,four,hf:4 runs
+ext_hf__video174,ext_hf,hf_AUS-ENG,train,,0,201,25.0,boundary,four,hf:4 runs
+ext_hf__video230,ext_hf,hf_IND-SA,train,,0,125,25.0,boundary,four,hf:4 runs
+ext_hf__video041,ext_hf,hf_NZ-PAK,train,,0,301,59.94,no_event,,hf:wicket
+ext_hf__video193,ext_hf,hf_AUS-ENG,train,,0,251,25.0,boundary,four,hf:4 runs
+ext_hf__video094,ext_hf,hf_SL-WI,train,,0,225,25.0,boundary,four,hf:4 runs
+ext_hf__video032,ext_hf,hf_NZ-PAK,train,,0,540,59.94,boundary,four,hf:4 runs
+ext_hf__video162,ext_hf,hf_AUS-ENG,train,,0,126,25.0,boundary,four,hf:4 runs
+ext_hf__video207,ext_hf,hf_PAK-ZIM,train,,0,176,25.0,boundary,four,hf:4 runs
+ext_hf__video097,ext_hf,hf_PAK-ZIM,train,,0,142,25.0,boundary,four,hf:4 runs
+ext_hf__video102,ext_hf,hf_PAK-ZIM,train,,0,201,25.0,boundary,four,hf:4 runs
+ext_hf__video232,ext_hf,hf_IND-SA,train,,0,125,25.0,boundary,four,hf:4 runs
+ext_hf__video244,ext_hf,hf_IND-SA,train,,0,100,25.0,boundary,four,hf:4 runs
+ext_hf__video170,ext_hf,hf_AUS-ENG,train,,0,201,25.0,boundary,four,hf:4 runs
+ext_hf__video238,ext_hf,hf_IND-SA,train,,0,150,25.0,boundary,four,hf:4 runs
+ext_hf__video098,ext_hf,hf_PAK-ZIM,train,,0,201,25.0,boundary,four,hf:4 runs
+ext_hf__video146,ext_hf,hf_AUS-ENG,train,,0,401,25.0,boundary,four,hf:4 runs
+ext_hf__video145,ext_hf,hf_AUS-ENG,train,,0,526,25.0,no_event,,hf:2 runs
+ext_hf__video227,ext_hf,hf_IND-SA,train,,0,125,25.0,boundary,four,hf:4 runs
+ext_hf__video256,ext_hf,hf_IND-SA,train,,0,125,25.0,boundary,four,hf:4 runs
+ext_hf__video236,ext_hf,hf_IND-SA,train,,0,100,25.0,boundary,four,hf:4 runs
+ext_hf__video045,ext_hf,hf_NZ,train,,0,361,59.94,no_event,,hf:1 run
+ext_hf__video035,ext_hf,hf_NZ-PAK,train,,0,540,59.94,boundary,four,hf:4 runs
+ext_hf__video108,ext_hf,hf_PAK-ZIM,train,,0,201,25.0,no_event,,hf:wicket
+ext_hf__video179,ext_hf,hf_AUS-ENG,train,,0,351,25.0,no_event,,hf:wicket
+ext_hf__video122,ext_hf,hf_SL-WI,train,,0,200,25.0,boundary,four,hf:4 runs
+ext_hf__video242,ext_hf,hf_IND-SA,train,,0,150,25.0,no_event,,hf:wicket
+ext_hf__video054,ext_hf,hf_NZ-PAK,train,,0,402,59.94,boundary,four,hf:4 runs
+ext_hf__video111,ext_hf,hf_PAK-ZIM,train,,0,276,25.0,no_event,,"hf:1 run, wicket"
+ext_hf__video192,ext_hf,hf_AUS-ENG,train,,0,251,25.0,boundary,four,hf:4 runs
+ext_hf__video197,ext_hf,hf_PAK-ZIM,train,,0,226,25.0,no_event,,hf:wicket
+ext_hf__video105,ext_hf,hf_PAK-ZIM,train,,0,176,25.0,boundary,four,hf:4 runs
+ext_hf__video234,ext_hf,hf_IND-SA,train,,0,125,25.0,boundary,four,hf:4 runs
+ext_hf__video185,ext_hf,hf_AUS-ENG,train,,0,276,25.0,boundary,four,hf:4 runs
+ext_hf__video186,ext_hf,hf_AUS-ENG,train,,0,201,25.0,boundary,four,hf:4 runs
+ext_hf__video053,ext_hf,hf_NZ-PAK,train,,0,301,59.94,no_event,,hf:wicket
+ext_hf__video150,ext_hf,hf_AUS-ENG,train,,0,101,25.0,no_event,,hf:wicket
+ext_hf__video051,ext_hf,hf_NZ-PAK,train,,0,420,59.94,no_event,,hf:wicket
+ext_hf__video220,ext_hf,hf_PAK-ZIM,train,,0,126,25.0,boundary,four,hf:4 runs
+ext_hf__video061,ext_hf,hf_NZ-PAK,train,,0,541,59.94,no_event,,hf:wicket
+ext_hf__video245,ext_hf,hf_IND-SA,train,,0,150,25.0,boundary,four,hf:4 runs
+ext_hf__video248,ext_hf,hf_IND-SA,train,,0,150,25.0,boundary,four,hf:4 runs
+ext_hf__video173,ext_hf,hf_AUS-ENG,train,,0,151,25.0,boundary,six,hf:6 runs
+ext_hf__video168,ext_hf,hf_AUS-ENG,train,,0,151,25.0,boundary,four,hf:4 runs
+ext_hf__video124,ext_hf,hf_SL-WI,train,,0,150,25.0,boundary,four,hf:4 runs
+ext_hf__video127,ext_hf,hf_SL-WI,train,,0,175,25.0,boundary,four,hf:4 runs
+ext_hf__video247,ext_hf,hf_IND-SA,train,,0,273,25.0,boundary,four,hf:4 runs
+ext_hf__video164,ext_hf,hf_AUS-ENG,train,,0,151,25.0,boundary,four,hf:4 runs
+ext_hf__video194,ext_hf,hf_PAK-ZIM,train,,0,165,25.0,no_event,,hf:wicket
+ext_hf__video152,ext_hf,hf_AUS-ENG,train,,0,126,25.0,no_event,,hf:wicket
+ext_hf__video138,ext_hf,hf_AUS-ENG,train,,0,301,25.0,boundary,four,hf:4 runs
+ext_hf__video226,ext_hf,hf_IND-SA,train,,0,150,25.0,boundary,four,hf:4 runs
+ext_hf__video021,ext_hf,hf_IND-SA,train,,0,125,25.0,no_event,,hf:2 runs
+ext_hf__video228,ext_hf,hf_IND-SA,train,,0,200,25.0,boundary,six,hf:6 runs
+ext_hf__video259,ext_hf,hf_IND-SA,train,,0,249,25.0,boundary,four,hf:4 runs
+ext_hf__video133,ext_hf,hf_SL-WI,train,,0,225,25.0,boundary,four,hf:4 runs
+ext_hf__video020,ext_hf,hf_IND-SA,train,,0,100,25.0,boundary,four,hf:4 runs
+ext_hf__video027,ext_hf,hf_IND-SA,train,,0,125,25.0,boundary,six,hf:6 runs
+ext_hf__video258,ext_hf,hf_IND-SA,train,,0,150,25.0,boundary,four,hf:4 runs
+ext_hf__video181,ext_hf,hf_AUS-ENG,train,,0,376,25.0,no_event,,hf:wicket
+ext_hf__video240,ext_hf,hf_IND-SA,train,,0,200,25.0,no_event,,hf:wicket
+ext_hf__video214,ext_hf,hf_PAK-ZIM,train,,0,251,25.0,no_event,,hf:wicket
+ext_hf__video017,ext_hf,hf_IND-SA,train,,0,150,25.0,boundary,six,hf:6 runs
+ext_hf__video191,ext_hf,hf_AUS-ENG,train,,0,401,25.0,boundary,six,hf:6 runs
+ext_hf__video019,ext_hf,hf_IND-SA,train,,0,112,25.0,boundary,four,hf:4 runs
+ext_hf__video115,ext_hf,hf_SL-WI,train,,0,200,25.0,boundary,four,hf:4 runs
+ext_hf__video246,ext_hf,hf_IND-SA,train,,0,225,25.0,boundary,six,hf:6 runs
+ext_hf__video068,ext_hf,hf_SL-WI,train,,0,161,25.0,boundary,four,hf:4 runs
+ext_hf__video167,ext_hf,hf_AUS-ENG,train,,0,176,25.0,boundary,four,hf:4 runs
+ext_hf__video243,ext_hf,hf_IND-SA,train,,0,150,25.0,boundary,four,hf:4 runs
+ext_hf__video210,ext_hf,hf_PAK-ZIM,train,,0,301,25.0,no_event,,hf:wicket
+ext_hf__video155,ext_hf,hf_AUS-ENG,train,,0,251,25.0,no_event,,hf:wicket
+ext_hf__video148,ext_hf,hf_AUS-ENG,train,,0,301,25.0,boundary,six,hf:6 runs
+ext_hf__video008,ext_hf,hf_IND-SA,train,,0,150,25.0,no_event,,hf:wicket
+ext_hf__video057,ext_hf,hf_NZ-PAK,train,,0,420,59.94,no_event,,hf:wicket
+ext_hf__video002,ext_hf,hf_IND-SA,train,,0,200,25.0,no_event,,hf:wicket
+ext_hf__video072,ext_hf,hf_SL-WI,train,,0,175,25.0,boundary,four,hf:4 runs
+ext_hf__video047,ext_hf,hf_NZ-PAK,train,,0,421,59.94,boundary,six,hf:6 runs
+ext_hf__video103,ext_hf,hf_PAK-ZIM,train,,0,201,25.0,boundary,four,hf:4 runs
+ext_hf__video120,ext_hf,hf_SL-WI,train,,0,175,25.0,boundary,six,hf:6 runs
+ext_hf__video078,ext_hf,hf_SL-WI,train,,0,125,25.0,no_event,,hf:wicket
+ext_hf__video069,ext_hf,hf_SL-WI,train,,0,175,25.0,no_event,,hf:wicket
+ext_hf__video075,ext_hf,hf_SL-WI,train,,0,175,25.0,boundary,four,hf:4 runs
+ext_hf__video083,ext_hf,hf_SL-WI,train,,0,125,25.0,no_event,,hf:dot ball
+ext_hf__video250,ext_hf,hf_IND-SA,train,,0,100,25.0,boundary,four,hf:4 runs
+ext_hf__video144,ext_hf,hf_AUS-ENG,train,,0,276,25.0,boundary,four,hf:4 runs
+ext_hf__video079,ext_hf,hf_SL-WI,train,,0,175,25.0,boundary,four,hf:4 runs
+ext_hf__video011,ext_hf,hf_IND-SA,train,,0,125,25.0,boundary,six,hf:6 runs
+ext_hf__video090,ext_hf,hf_SL-WI,train,,0,175,25.0,boundary,six,hf:6 runs
+ext_hf__video031,ext_hf,hf_IND-SA,train,,0,150,25.0,boundary,six,hf:6 runs
+ext_hf__video084,ext_hf,hf_SL-WI,train,,0,200,25.0,boundary,four,hf:4 runs
+ext_hf__video085,ext_hf,hf_SL-WI,train,,0,174,25.0,boundary,six,hf:6 runs
+ext_hf__video024,ext_hf,hf_IND-SA,train,,0,150,25.0,boundary,six,hf:6 runs
+ext_hf__video065,ext_hf,hf_NZ-PAK,train,,0,421,59.94,boundary,four,hf:4 runs
+ext_hf__video022,ext_hf,hf_IND-SA,train,,0,125,25.0,boundary,four,hf:4 runs
+ext_hf__video175,ext_hf,hf_AUS-ENG,train,,0,151,25.0,boundary,four,hf:4 runs
+ext_hf__video071,ext_hf,hf_SL-WI,train,,0,175,25.0,boundary,four,hf:4 runs
+ext_hf__video233,ext_hf,hf_IND-SA,train,,0,150,25.0,boundary,four,hf:4 runs
+ext_hf__video025,ext_hf,hf_IND-SA,train,,0,150,25.0,boundary,four,hf:4 runs
+ext_hf__video030,ext_hf,hf_IND-SA,train,,0,125,25.0,no_event,,hf:1 run
+ext_hf__video048,ext_hf,hf_NZ-PAK,train,,0,421,59.94,boundary,four,hf:4 runs
+ext_hf__video166,ext_hf,hf_AUS-ENG,train,,0,201,25.0,no_event,,hf:2 runs
+ext_hf__video099,ext_hf,hf_PAK-ZIM,train,,0,201,25.0,boundary,four,hf:4 runs
+ext_hf__video224,ext_hf,hf_PAK-ZIM,train,,0,176,25.0,boundary,four,hf:4 runs
+ext_hf__video033,ext_hf,hf_NZ-PAK,train,,0,540,59.94,boundary,four,hf:4 runs
+ext_hf__video109,ext_hf,hf_PAK-ZIM,train,,0,226,25.0,no_event,,hf:wicket
+ext_hf__video113,ext_hf,hf_SL-WI,train,,0,325,25.0,boundary,four,hf:4 runs
+ext_hf__video182,ext_hf,hf_AUS-ENG,train,,0,501,25.0,no_event,,hf:dot ball
+ext_hf__video067,ext_hf,hf_NZ-PAK,train,,0,421,59.94,boundary,six,hf:6 runs
+ext_hf__video123,ext_hf,hf_SL-WI,train,,0,150,25.0,boundary,four,hf:4 runs
+ext_hf__video231,ext_hf,hf_IND-SA,train,,0,150,25.0,boundary,four,hf:4 runs
+ext_hf__video126,ext_hf,hf_SL-WI,train,,0,200,25.0,no_event,,hf:dot ball
+ext_hf__video221,ext_hf,hf_PAK-ZIM,train,,0,176,25.0,no_event,,hf:wicket
+ext_kw__legal_test_legalballs31,ext_kw,kw_kaggle_wide,train,,0,32,25.806,no_event,,kw:legal
+ext_kw__legal_test_legalballs32,ext_kw,kw_kaggle_wide,train,,0,55,25.463,no_event,,kw:legal
+ext_kw__legal_test_legalballs34,ext_kw,kw_kaggle_wide,train,,0,39,25.658,no_event,,kw:legal
+ext_kw__legal_test_legalballs35,ext_kw,kw_kaggle_wide,train,,0,44,25.581,no_event,,kw:legal
+ext_kw__legal_test_legalballs36,ext_kw,kw_kaggle_wide,train,,0,40,25.641,no_event,,kw:legal
+ext_kw__legal_test_legalballs38,ext_kw,kw_kaggle_wide,train,,0,57,25.446,no_event,,kw:legal
+ext_kw__legal_test_legalballs39,ext_kw,kw_kaggle_wide,train,,0,40,25.641,no_event,,kw:legal
+ext_kw__legal_test_v10_lb,ext_kw,kw_kaggle_wide,train,,0,28,25.926,no_event,,kw:legal
+ext_kw__legal_test_v11_lb,ext_kw,kw_kaggle_wide,train,,0,35,25.735,no_event,,kw:legal
+ext_kw__legal_test_v12_lb,ext_kw,kw_kaggle_wide,train,,0,64,25.397,no_event,,kw:legal
+ext_kw__legal_test_v13_lb,ext_kw,kw_kaggle_wide,train,,0,40,25.641,no_event,,kw:legal
+ext_kw__legal_test_v8_lb,ext_kw,kw_kaggle_wide,train,,0,35,25.735,no_event,,kw:legal
+ext_kw__wide_test_w11,ext_kw,kw_kaggle_wide,train,,0,53,28.913,wide,,kw:wide
+ext_kw__wide_test_w12,ext_kw,kw_kaggle_wide,train,,0,85,29.483,wide,,kw:wide
+ext_kw__wide_test_w15,ext_kw,kw_kaggle_wide,train,,0,82,29.82,wide,,kw:wide
+ext_kw__wide_test_w16,ext_kw,kw_kaggle_wide,train,,0,109,30.142,wide,,kw:wide
+ext_kw__wide_test_w7,ext_kw,kw_kaggle_wide,train,,0,47,30.002,wide,,kw:wide
+ext_kw__lbw_train_lbw1,ext_kw,kw_kaggle_wide,train,,0,36,25.714,no_event,,kw:lbw
+ext_kw__lbw_train_lbw10,ext_kw,kw_kaggle_wide,train,,0,30,25.862,no_event,,kw:lbw
+ext_kw__lbw_train_lbw11,ext_kw,kw_kaggle_wide,train,,0,36,25.714,no_event,,kw:lbw
+ext_kw__lbw_train_lbw12,ext_kw,kw_kaggle_wide,train,,0,42,25.61,no_event,,kw:lbw
+ext_kw__lbw_train_lbw13,ext_kw,kw_kaggle_wide,train,,0,51,25.5,no_event,,kw:lbw
+ext_kw__lbw_train_lbw14,ext_kw,kw_kaggle_wide,train,,0,38,25.676,no_event,,kw:lbw
+ext_kw__lbw_train_lbw15t,ext_kw,kw_kaggle_wide,train,,0,68,25.373,no_event,,kw:lbw
+ext_kw__lbw_train_lbw16,ext_kw,kw_kaggle_wide,train,,0,44,25.581,no_event,,kw:lbw
+ext_kw__lbw_train_lbw17,ext_kw,kw_kaggle_wide,train,,0,27,25.962,no_event,,kw:lbw
+ext_kw__lbw_train_lbw18,ext_kw,kw_kaggle_wide,train,,0,31,25.833,no_event,,kw:lbw
+ext_kw__lbw_train_lbw19,ext_kw,kw_kaggle_wide,train,,0,56,25.455,no_event,,kw:lbw
+ext_kw__lbw_train_lbw2,ext_kw,kw_kaggle_wide,train,,0,51,25.5,no_event,,kw:lbw
+ext_kw__lbw_train_lbw20,ext_kw,kw_kaggle_wide,train,,0,44,25.581,no_event,,kw:lbw
+ext_kw__lbw_train_lbw21,ext_kw,kw_kaggle_wide,train,,0,21,26.25,no_event,,kw:lbw
+ext_kw__lbw_train_lbw22,ext_kw,kw_kaggle_wide,train,,0,45,25.568,no_event,,kw:lbw
+ext_kw__lbw_train_lbw23,ext_kw,kw_kaggle_wide,train,,0,38,25.676,no_event,,kw:lbw
+ext_kw__lbw_train_lbw24,ext_kw,kw_kaggle_wide,train,,0,31,25.833,no_event,,kw:lbw
+ext_kw__lbw_train_lbw25,ext_kw,kw_kaggle_wide,train,,0,34,25.758,no_event,,kw:lbw
+ext_kw__lbw_train_lbw26t,ext_kw,kw_kaggle_wide,train,,0,30,25.862,no_event,,kw:lbw
+ext_kw__lbw_train_lbw27,ext_kw,kw_kaggle_wide,train,,0,18,26.471,no_event,,kw:lbw
+ext_kw__lbw_train_lbw28,ext_kw,kw_kaggle_wide,train,,0,45,25.568,no_event,,kw:lbw
+ext_kw__lbw_train_lbw29,ext_kw,kw_kaggle_wide,train,,0,46,25.556,no_event,,kw:lbw
+ext_kw__lbw_train_lbw3,ext_kw,kw_kaggle_wide,train,,0,55,25.463,no_event,,kw:lbw
+ext_kw__lbw_train_lbw30,ext_kw,kw_kaggle_wide,train,,0,27,25.962,no_event,,kw:lbw
+ext_kw__lbw_train_lbw4,ext_kw,kw_kaggle_wide,train,,0,49,25.521,no_event,,kw:lbw
+ext_kw__lbw_train_lbw5,ext_kw,kw_kaggle_wide,train,,0,45,25.568,no_event,,kw:lbw
+ext_kw__lbw_train_lbw6,ext_kw,kw_kaggle_wide,train,,0,45,25.568,no_event,,kw:lbw
+ext_kw__lbw_train_lbw7,ext_kw,kw_kaggle_wide,train,,0,33,25.781,no_event,,kw:lbw
+ext_kw__lbw_train_lbw8,ext_kw,kw_kaggle_wide,train,,0,15,26.786,no_event,,kw:lbw
+ext_kw__lbw_train_lbw9,ext_kw,kw_kaggle_wide,train,,0,37,25.694,no_event,,kw:lbw
+ext_kw__legal_train_legalballs14,ext_kw,kw_kaggle_wide,train,,0,45,25.568,no_event,,kw:legal
+ext_kw__legal_train_legalballs15,ext_kw,kw_kaggle_wide,train,,0,38,25.676,no_event,,kw:legal
+ext_kw__legal_train_legalballs16,ext_kw,kw_kaggle_wide,train,,0,43,25.595,no_event,,kw:legal
+ext_kw__legal_train_legalballs17,ext_kw,kw_kaggle_wide,train,,0,42,25.61,no_event,,kw:legal
+ext_kw__legal_train_legalballs18,ext_kw,kw_kaggle_wide,train,,0,36,25.714,no_event,,kw:legal
+ext_kw__legal_train_legalballs19,ext_kw,kw_kaggle_wide,train,,0,81,25.312,no_event,,kw:legal
+ext_kw__legal_train_legalballs20,ext_kw,kw_kaggle_wide,train,,0,69,25.368,no_event,,kw:legal
+ext_kw__legal_train_legalballs21,ext_kw,kw_kaggle_wide,train,,0,50,25.51,no_event,,kw:legal
+ext_kw__legal_train_legalballs22,ext_kw,kw_kaggle_wide,train,,0,78,25.325,no_event,,kw:legal
+ext_kw__legal_train_legalballs23,ext_kw,kw_kaggle_wide,train,,0,53,25.481,no_event,,kw:legal
+ext_kw__legal_train_legalballs25,ext_kw,kw_kaggle_wide,train,,0,51,25.5,no_event,,kw:legal
+ext_kw__legal_train_legalballs26,ext_kw,kw_kaggle_wide,train,,0,37,25.694,no_event,,kw:legal
+ext_kw__legal_train_legalballs27,ext_kw,kw_kaggle_wide,train,,0,42,25.61,no_event,,kw:legal
+ext_kw__legal_train_legalballs28,ext_kw,kw_kaggle_wide,train,,0,56,25.455,no_event,,kw:legal
+ext_kw__legal_train_legalballs29,ext_kw,kw_kaggle_wide,train,,0,44,25.581,no_event,,kw:legal
+ext_kw__legal_train_legalballs30,ext_kw,kw_kaggle_wide,train,,0,27,25.962,no_event,,kw:legal
+ext_kw__legal_train_legalballs40,ext_kw,kw_kaggle_wide,train,,0,43,25.595,no_event,,kw:legal
+ext_kw__legal_train_legalballs41,ext_kw,kw_kaggle_wide,train,,0,46,25.556,no_event,,kw:legal
+ext_kw__legal_train_legalballs43,ext_kw,kw_kaggle_wide,train,,0,43,25.595,no_event,,kw:legal
+ext_kw__legal_train_legalballs44,ext_kw,kw_kaggle_wide,train,,0,43,25.595,no_event,,kw:legal
+ext_kw__legal_train_legalballs45,ext_kw,kw_kaggle_wide,train,,0,37,25.694,no_event,,kw:legal
+ext_kw__legal_train_legalballs46,ext_kw,kw_kaggle_wide,train,,0,34,25.758,no_event,,kw:legal
+ext_kw__legal_train_legalballs47,ext_kw,kw_kaggle_wide,train,,0,35,25.735,no_event,,kw:legal
+ext_kw__legal_train_legalballs49,ext_kw,kw_kaggle_wide,train,,0,31,25.833,no_event,,kw:legal
+ext_kw__legal_train_legalballs50,ext_kw,kw_kaggle_wide,train,,0,43,25.595,no_event,,kw:legal
+ext_kw__legal_train_legalballs51,ext_kw,kw_kaggle_wide,train,,0,53,25.481,no_event,,kw:legal
+ext_kw__legal_train_legalballs52,ext_kw,kw_kaggle_wide,train,,0,48,25.532,no_event,,kw:legal
+ext_kw__legal_train_legalballs53t,ext_kw,kw_kaggle_wide,train,,0,41,25.625,no_event,,kw:legal
+ext_kw__legal_train_legalballs54,ext_kw,kw_kaggle_wide,train,,0,41,25.625,no_event,,kw:legal
+ext_kw__legal_train_legalballs55,ext_kw,kw_kaggle_wide,train,,0,46,25.556,no_event,,kw:legal
+ext_kw__legal_train_legalballs57,ext_kw,kw_kaggle_wide,train,,0,51,25.5,no_event,,kw:legal
+ext_kw__legal_train_legalballs58,ext_kw,kw_kaggle_wide,train,,0,52,25.49,no_event,,kw:legal
+ext_kw__legal_train_v1_lb,ext_kw,kw_kaggle_wide,train,,0,30,30.0,no_event,,kw:legal
+ext_kw__legal_train_v2_lb,ext_kw,kw_kaggle_wide,train,,0,37,30.0,no_event,,kw:legal
+ext_kw__legal_train_v6_lb,ext_kw,kw_kaggle_wide,train,,0,52,25.49,no_event,,kw:legal
+ext_kw__wide_train_v1,ext_kw,kw_kaggle_wide,train,,0,61,30.0,wide,,kw:wide
+ext_kw__wide_train_v10,ext_kw,kw_kaggle_wide,train,,0,37,30.008,wide,,kw:wide
+ext_kw__wide_train_v11,ext_kw,kw_kaggle_wide,train,,0,35,30.0,wide,,kw:wide
+ext_kw__wide_train_v12,ext_kw,kw_kaggle_wide,train,,0,47,30.013,wide,,kw:wide
+ext_kw__wide_train_v13,ext_kw,kw_kaggle_wide,train,,0,39,30.023,wide,,kw:wide
+ext_kw__wide_train_v14,ext_kw,kw_kaggle_wide,train,,0,56,30.0,wide,,kw:wide
+ext_kw__wide_train_v15,ext_kw,kw_kaggle_wide,train,,0,86,30.0,wide,,kw:wide
+ext_kw__wide_train_v16,ext_kw,kw_kaggle_wide,train,,0,82,30.0,wide,,kw:wide
+ext_kw__wide_train_v17,ext_kw,kw_kaggle_wide,train,,0,32,30.0,wide,,kw:wide
+ext_kw__wide_train_v2,ext_kw,kw_kaggle_wide,train,,0,45,25.0,wide,,kw:wide
+ext_kw__wide_train_v3,ext_kw,kw_kaggle_wide,train,,0,37,25.0,wide,,kw:wide
+ext_kw__wide_train_v4,ext_kw,kw_kaggle_wide,train,,0,53,30.0,wide,,kw:wide
+ext_kw__wide_train_v7,ext_kw,kw_kaggle_wide,train,,0,32,30.0,wide,,kw:wide
+ext_kw__wide_train_v8,ext_kw,kw_kaggle_wide,train,,0,27,30.033,wide,,kw:wide
+ext_kw__wide_train_v9,ext_kw,kw_kaggle_wide,train,,0,32,30.0,wide,,kw:wide
+ext_kw__wide_train_w1,ext_kw,kw_kaggle_wide,train,,0,64,29.771,wide,,kw:wide
+ext_kw__wide_train_w2,ext_kw,kw_kaggle_wide,train,,0,52,30.297,wide,,kw:wide
+ext_kw__wide_train_w3,ext_kw,kw_kaggle_wide,train,,0,89,30.344,wide,,kw:wide
+ext_kw__wide_train_w4,ext_kw,kw_kaggle_wide,train,,0,41,30.752,wide,,kw:wide
+ext_kw__wide_train_w5,ext_kw,kw_kaggle_wide,train,,0,57,30.269,wide,,kw:wide
+ext_kw__wide_train_w6,ext_kw,kw_kaggle_wide,train,,0,56,29.22,wide,,kw:wide
+ext_kw__wide_train_wideballs1,ext_kw,kw_kaggle_wide,train,,0,37,25.694,wide,,kw:wide
+ext_kw__wide_train_wideballs10,ext_kw,kw_kaggle_wide,train,,0,47,25.543,wide,,kw:wide
+ext_kw__wide_train_wideballs2,ext_kw,kw_kaggle_wide,train,,0,71,25.357,wide,,kw:wide
+ext_kw__wide_train_wideballs3,ext_kw,kw_kaggle_wide,train,,0,53,25.481,wide,,kw:wide
+ext_kw__wide_train_wideballs4,ext_kw,kw_kaggle_wide,train,,0,67,25.379,wide,,kw:wide
+ext_kw__wide_train_wideballs5,ext_kw,kw_kaggle_wide,train,,0,57,25.446,wide,,kw:wide
+ext_kw__wide_train_wideballs6,ext_kw,kw_kaggle_wide,train,,0,73,25.347,wide,,kw:wide
+ext_kw__wide_train_wideballs7,ext_kw,kw_kaggle_wide,train,,0,57,25.446,wide,,kw:wide
+ext_kw__wide_train_wideballs8,ext_kw,kw_kaggle_wide,train,,0,72,25.352,wide,,kw:wide
+ext_kw__wide_train_wideballs9,ext_kw,kw_kaggle_wide,train,,0,65,25.391,wide,,kw:wide

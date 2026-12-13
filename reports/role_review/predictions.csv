@@ -1,0 +1,251 @@
+sample,clip_id,frame,box,track_id,role,role_conf
+0,yLpo5J7WyAU__p000,12,0,4,Other Person,0.964
+0,yLpo5J7WyAU__p000,12,1,8,Other Person,0.5
+0,yLpo5J7WyAU__p000,12,2,9,Wicketkeeper,0.992
+0,yLpo5J7WyAU__p000,12,3,10,Striker,0.904
+0,yLpo5J7WyAU__p000,12,4,11,Other Person,0.96
+0,yLpo5J7WyAU__p000,12,5,7,Non-Striker,0.516
+0,yLpo5J7WyAU__p000,12,6,16,Umpire,0.859
+1,yLpo5J7WyAU__p001,12,0,1,Wicketkeeper,0.999
+1,yLpo5J7WyAU__p001,12,1,2,Striker,0.914
+1,yLpo5J7WyAU__p001,12,2,3,Other Person,0.97
+1,yLpo5J7WyAU__p001,12,3,4,Umpire,0.99
+1,yLpo5J7WyAU__p001,12,4,5,Non-Striker,0.932
+2,yLpo5J7WyAU__p002,12,0,1,Non-Striker,0.881
+2,yLpo5J7WyAU__p002,12,1,2,Striker,0.947
+2,yLpo5J7WyAU__p002,12,2,3,Wicketkeeper,0.979
+2,yLpo5J7WyAU__p002,12,3,4,Other Person,0.977
+2,yLpo5J7WyAU__p002,12,4,5,Umpire,0.971
+2,yLpo5J7WyAU__p002,12,5,11,Umpire,0.988
+3,yLpo5J7WyAU__p005,12,0,1,Non-Striker,0.899
+3,yLpo5J7WyAU__p005,12,1,2,Wicketkeeper,0.998
+3,yLpo5J7WyAU__p005,12,2,3,Striker,0.839
+3,yLpo5J7WyAU__p005,12,3,5,Other Person,0.962
+3,yLpo5J7WyAU__p005,12,4,4,Umpire,0.938
+3,yLpo5J7WyAU__p005,12,5,9,Umpire,0.919
+4,yLpo5J7WyAU__p007,12,0,1,Other Person,0.5
+4,yLpo5J7WyAU__p007,12,1,2,Striker,0.725
+4,yLpo5J7WyAU__p007,12,2,3,Wicketkeeper,0.995
+4,yLpo5J7WyAU__p007,12,3,4,Umpire,0.834
+4,yLpo5J7WyAU__p007,12,4,5,Other Person,0.973
+4,yLpo5J7WyAU__p007,12,5,9,Umpire,0.994
+5,yLpo5J7WyAU__p008,12,0,1,Wicketkeeper,0.983
+5,yLpo5J7WyAU__p008,12,1,2,Striker,0.925
+5,yLpo5J7WyAU__p008,12,2,3,Other Person,0.951
+5,yLpo5J7WyAU__p008,12,3,4,Umpire,0.943
+5,yLpo5J7WyAU__p008,12,4,5,Non-Striker,0.973
+6,yLpo5J7WyAU__p009,12,0,1,Other Person,0.95
+6,yLpo5J7WyAU__p009,12,1,2,Umpire,0.99
+6,yLpo5J7WyAU__p009,12,2,5,Wicketkeeper,0.597
+6,yLpo5J7WyAU__p009,12,3,6,Non-Striker,0.971
+6,yLpo5J7WyAU__p009,12,4,7,Striker,0.784
+7,yLpo5J7WyAU__p011,12,0,1,Striker,0.819
+7,yLpo5J7WyAU__p011,12,1,2,Umpire,0.995
+7,yLpo5J7WyAU__p011,12,2,3,Non-Striker,0.812
+7,yLpo5J7WyAU__p011,12,3,4,Wicketkeeper,0.972
+7,yLpo5J7WyAU__p011,12,4,5,Other Person,0.979
+8,yLpo5J7WyAU__p013,12,0,1,Non-Striker,0.95
+8,yLpo5J7WyAU__p013,12,1,2,Wicketkeeper,0.591
+8,yLpo5J7WyAU__p013,12,2,3,Other Person,0.907
+8,yLpo5J7WyAU__p013,12,3,4,Striker,0.831
+8,yLpo5J7WyAU__p013,12,4,5,Umpire,0.999
+9,yLpo5J7WyAU__p015,12,0,3,Wicketkeeper,0.591
+9,yLpo5J7WyAU__p015,12,1,4,Other Person,0.894
+9,yLpo5J7WyAU__p015,12,2,5,Umpire,0.856
+9,yLpo5J7WyAU__p015,12,3,11,Non-Striker,0.978
+9,yLpo5J7WyAU__p015,12,4,16,Striker,0.627
+9,yLpo5J7WyAU__p015,12,5,18,Umpire,0.88
+10,yLpo5J7WyAU__p017,12,0,1,Non-Striker,0.963
+10,yLpo5J7WyAU__p017,12,1,3,Striker,0.872
+10,yLpo5J7WyAU__p017,12,2,4,Other Person,0.888
+10,yLpo5J7WyAU__p017,12,3,5,Wicketkeeper,0.99
+10,yLpo5J7WyAU__p017,12,4,2,Umpire,0.929
+10,yLpo5J7WyAU__p017,12,5,9,Umpire,0.762
+11,yLpo5J7WyAU__p019,12,0,1,Non-Striker,0.871
+11,yLpo5J7WyAU__p019,12,1,4,Striker,0.879
+11,yLpo5J7WyAU__p019,12,2,5,Wicketkeeper,0.595
+11,yLpo5J7WyAU__p019,12,3,6,Other Person,0.944
+11,yLpo5J7WyAU__p019,12,4,8,Umpire,0.707
+11,yLpo5J7WyAU__p019,12,5,11,Umpire,0.995
+12,yLpo5J7WyAU__p020,12,0,2,Non-Striker,0.692
+12,yLpo5J7WyAU__p020,12,1,3,Other Person,0.985
+12,yLpo5J7WyAU__p020,12,2,4,Wicketkeeper,0.639
+12,yLpo5J7WyAU__p020,12,3,5,Wicketkeeper,0.967
+12,yLpo5J7WyAU__p020,12,4,6,Umpire,0.924
+13,yLpo5J7WyAU__p021,12,0,1,Other Person,0.982
+13,yLpo5J7WyAU__p021,12,1,2,Non-Striker,0.612
+13,yLpo5J7WyAU__p021,12,2,3,Striker,0.504
+13,yLpo5J7WyAU__p021,12,3,4,Other Person,0.713
+13,yLpo5J7WyAU__p021,12,4,6,Wicketkeeper,0.65
+14,yLpo5J7WyAU__p022,12,0,1,Striker,0.796
+14,yLpo5J7WyAU__p022,12,1,2,Non-Striker,0.978
+14,yLpo5J7WyAU__p022,12,2,3,Wicketkeeper,0.595
+14,yLpo5J7WyAU__p022,12,3,4,Other Person,0.946
+14,yLpo5J7WyAU__p022,12,4,6,Umpire,0.995
+15,yLpo5J7WyAU__p023,12,0,1,Non-Striker,0.895
+15,yLpo5J7WyAU__p023,12,1,2,Striker,0.942
+15,yLpo5J7WyAU__p023,12,2,3,Other Person,0.977
+15,yLpo5J7WyAU__p023,12,3,4,Wicketkeeper,0.991
+15,yLpo5J7WyAU__p023,12,4,5,Umpire,0.981
+16,yLpo5J7WyAU__p024,12,0,1,Other Person,0.5
+16,yLpo5J7WyAU__p024,12,1,3,Striker,0.828
+16,yLpo5J7WyAU__p024,12,2,6,Other Person,0.981
+16,yLpo5J7WyAU__p024,12,3,7,Wicketkeeper,0.598
+16,yLpo5J7WyAU__p024,12,4,2,Umpire,0.633
+17,yLpo5J7WyAU__p025,12,0,2,Striker,0.825
+17,yLpo5J7WyAU__p025,12,1,3,Non-Striker,0.937
+17,yLpo5J7WyAU__p025,12,2,4,Wicketkeeper,0.591
+17,yLpo5J7WyAU__p025,12,3,6,Other Person,0.96
+18,yLpo5J7WyAU__p026,12,0,3,Umpire,0.921
+18,yLpo5J7WyAU__p026,12,1,7,Striker,0.889
+18,yLpo5J7WyAU__p026,12,2,8,Wicketkeeper,0.986
+18,yLpo5J7WyAU__p026,12,3,9,Non-Striker,0.913
+18,yLpo5J7WyAU__p026,12,4,13,Other Person,0.93
+19,yLpo5J7WyAU__p027,12,0,1,Non-Striker,0.898
+19,yLpo5J7WyAU__p027,12,1,2,Striker,0.791
+19,yLpo5J7WyAU__p027,12,2,3,Umpire,0.945
+19,yLpo5J7WyAU__p027,12,3,4,Other Person,0.977
+19,yLpo5J7WyAU__p027,12,4,5,Wicketkeeper,0.989
+20,yLpo5J7WyAU__p030,12,0,1,Non-Striker,0.731
+20,yLpo5J7WyAU__p030,12,1,2,Wicketkeeper,0.963
+20,yLpo5J7WyAU__p030,12,2,4,Umpire,0.961
+20,yLpo5J7WyAU__p030,12,3,5,Striker,0.838
+20,yLpo5J7WyAU__p030,12,4,6,Other Person,0.851
+21,yLpo5J7WyAU__p032,12,0,2,Umpire,0.616
+21,yLpo5J7WyAU__p032,12,1,3,Striker,0.961
+21,yLpo5J7WyAU__p032,12,2,4,Wicketkeeper,0.951
+21,yLpo5J7WyAU__p032,12,3,5,Non-Striker,0.823
+21,yLpo5J7WyAU__p032,12,4,1,Other Person,0.962
+22,yLpo5J7WyAU__p033,12,0,4,Other Person,0.925
+22,yLpo5J7WyAU__p033,12,1,5,Striker,0.952
+22,yLpo5J7WyAU__p033,12,2,8,Other Person,0.5
+22,yLpo5J7WyAU__p033,12,3,9,Wicketkeeper,0.996
+22,yLpo5J7WyAU__p033,12,4,11,Umpire,0.493
+23,yLpo5J7WyAU__p034,12,0,1,Non-Striker,0.756
+23,yLpo5J7WyAU__p034,12,1,2,Other Person,0.902
+23,yLpo5J7WyAU__p034,12,2,3,Wicketkeeper,0.992
+23,yLpo5J7WyAU__p034,12,3,4,Striker,0.93
+23,yLpo5J7WyAU__p034,12,4,5,Umpire,1.0
+24,yLpo5J7WyAU__p035,12,0,1,Non-Striker,0.813
+24,yLpo5J7WyAU__p035,12,1,2,Umpire,0.978
+24,yLpo5J7WyAU__p035,12,2,3,Striker,0.88
+24,yLpo5J7WyAU__p035,12,3,4,Other Person,0.94
+24,yLpo5J7WyAU__p035,12,4,5,Wicketkeeper,0.962
+25,yLpo5J7WyAU__p036,12,0,1,Non-Striker,0.943
+25,yLpo5J7WyAU__p036,12,1,2,Other Person,0.974
+25,yLpo5J7WyAU__p036,12,2,3,Striker,0.935
+25,yLpo5J7WyAU__p036,12,3,4,Wicketkeeper,0.984
+25,yLpo5J7WyAU__p036,12,4,5,Umpire,0.892
+26,yLpo5J7WyAU__p038,12,0,1,Non-Striker,0.979
+26,yLpo5J7WyAU__p038,12,1,3,Striker,0.912
+26,yLpo5J7WyAU__p038,12,2,4,Wicketkeeper,0.6
+26,yLpo5J7WyAU__p038,12,3,7,Other Person,0.932
+26,yLpo5J7WyAU__p038,12,4,5,Umpire,0.944
+27,yLpo5J7WyAU__p039,12,0,1,Non-Striker,0.939
+27,yLpo5J7WyAU__p039,12,1,2,Striker,0.905
+27,yLpo5J7WyAU__p039,12,2,3,Wicketkeeper,0.978
+27,yLpo5J7WyAU__p039,12,3,5,Umpire,0.845
+27,yLpo5J7WyAU__p039,12,4,8,Other Person,0.883
+28,yLpo5J7WyAU__p040,12,0,1,Non-Striker,0.959
+28,yLpo5J7WyAU__p040,12,1,2,Striker,0.912
+28,yLpo5J7WyAU__p040,12,2,3,Wicketkeeper,0.996
+28,yLpo5J7WyAU__p040,12,3,4,Other Person,0.461
+28,yLpo5J7WyAU__p040,12,4,5,Other Person,0.956
+29,yLpo5J7WyAU__p041,12,0,2,Striker,0.871
+29,yLpo5J7WyAU__p041,12,1,3,Non-Striker,0.812
+29,yLpo5J7WyAU__p041,12,2,4,Other Person,0.854
+29,yLpo5J7WyAU__p041,12,3,5,Umpire,0.802
+29,yLpo5J7WyAU__p041,12,4,6,Wicketkeeper,0.597
+30,yLpo5J7WyAU__p042,12,0,1,Non-Striker,0.66
+30,yLpo5J7WyAU__p042,12,1,2,Other Person,0.928
+30,yLpo5J7WyAU__p042,12,2,3,Striker,0.639
+30,yLpo5J7WyAU__p042,12,3,5,Other Person,0.773
+30,yLpo5J7WyAU__p042,12,4,7,Other Person,0.837
+30,yLpo5J7WyAU__p042,12,5,9,Other Person,0.902
+30,yLpo5J7WyAU__p042,12,6,10,Umpire,0.932
+31,yLpo5J7WyAU__p043,12,0,1,Wicketkeeper,0.599
+31,yLpo5J7WyAU__p043,12,1,2,Other Person,0.959
+31,yLpo5J7WyAU__p043,12,2,3,Striker,0.894
+31,yLpo5J7WyAU__p043,12,3,4,Non-Striker,0.901
+31,yLpo5J7WyAU__p043,12,4,5,Umpire,0.883
+31,yLpo5J7WyAU__p043,12,5,7,Umpire,0.986
+32,yLpo5J7WyAU__p045,12,0,1,Non-Striker,0.947
+32,yLpo5J7WyAU__p045,12,1,2,Striker,0.941
+32,yLpo5J7WyAU__p045,12,2,4,Umpire,0.952
+32,yLpo5J7WyAU__p045,12,3,5,Wicketkeeper,0.999
+32,yLpo5J7WyAU__p045,12,4,6,Other Person,0.984
+33,yLpo5J7WyAU__p047,12,0,2,Other Person,0.5
+33,yLpo5J7WyAU__p047,12,1,4,Other Person,0.5
+33,yLpo5J7WyAU__p047,12,2,5,Non-Striker,0.57
+33,yLpo5J7WyAU__p047,12,3,6,Other Person,0.882
+33,yLpo5J7WyAU__p047,12,4,7,Wicketkeeper,0.584
+34,yLpo5J7WyAU__p050,12,0,1,Non-Striker,0.944
+34,yLpo5J7WyAU__p050,12,1,2,Striker,0.769
+34,yLpo5J7WyAU__p050,12,2,3,Wicketkeeper,0.594
+34,yLpo5J7WyAU__p050,12,3,4,Umpire,0.861
+34,yLpo5J7WyAU__p050,12,4,5,Other Person,0.893
+34,yLpo5J7WyAU__p050,12,5,11,Other Person,0.914
+35,yLpo5J7WyAU__p054,12,0,3,Other Person,0.5
+35,yLpo5J7WyAU__p054,12,1,5,Other Person,0.501
+35,yLpo5J7WyAU__p054,12,2,6,Striker,0.822
+35,yLpo5J7WyAU__p054,12,3,7,Wicketkeeper,0.992
+35,yLpo5J7WyAU__p054,12,4,8,Other Person,0.926
+36,yLpo5J7WyAU__p056,12,0,2,Umpire,0.981
+36,yLpo5J7WyAU__p056,12,1,3,Other Person,0.57
+36,yLpo5J7WyAU__p056,12,2,5,Wicketkeeper,0.648
+37,yLpo5J7WyAU__p057,12,0,1,Non-Striker,0.953
+37,yLpo5J7WyAU__p057,12,1,2,Striker,0.581
+37,yLpo5J7WyAU__p057,12,2,6,Umpire,0.955
+37,yLpo5J7WyAU__p057,12,3,7,Wicketkeeper,0.999
+37,yLpo5J7WyAU__p057,12,4,9,Other Person,0.941
+38,yLpo5J7WyAU__p059,12,0,2,Non-Striker,0.923
+38,yLpo5J7WyAU__p059,12,1,4,Other Person,0.962
+38,yLpo5J7WyAU__p059,12,2,5,Striker,0.958
+38,yLpo5J7WyAU__p059,12,3,7,Wicketkeeper,0.598
+38,yLpo5J7WyAU__p059,12,4,8,Umpire,0.981
+39,yLpo5J7WyAU__p061,12,0,1,Non-Striker,0.761
+39,yLpo5J7WyAU__p061,12,1,2,Striker,0.879
+39,yLpo5J7WyAU__p061,12,2,3,Umpire,0.764
+39,yLpo5J7WyAU__p061,12,3,4,Wicketkeeper,0.895
+39,yLpo5J7WyAU__p061,12,4,5,Other Person,0.938
+39,yLpo5J7WyAU__p061,12,5,9,Umpire,0.992
+40,yLpo5J7WyAU__p062,12,0,1,Umpire,0.95
+40,yLpo5J7WyAU__p062,12,1,2,Striker,0.705
+40,yLpo5J7WyAU__p062,12,2,3,Non-Striker,0.811
+40,yLpo5J7WyAU__p062,12,3,4,Wicketkeeper,0.972
+40,yLpo5J7WyAU__p062,12,4,6,Other Person,0.873
+40,yLpo5J7WyAU__p062,12,5,10,Other Person,0.867
+40,yLpo5J7WyAU__p062,12,6,11,Umpire,0.936
+41,FrARVyykkCU__p000,12,0,1,Non-Striker,0.973
+41,FrARVyykkCU__p000,12,1,2,Other Person,0.975
+41,FrARVyykkCU__p000,12,2,3,Other Person,0.981
+41,FrARVyykkCU__p000,12,3,4,Striker,0.934
+41,FrARVyykkCU__p000,12,4,5,Umpire,0.997
+41,FrARVyykkCU__p000,12,5,6,Other Person,0.856
+41,FrARVyykkCU__p000,12,6,7,Wicketkeeper,0.926
+41,FrARVyykkCU__p000,12,7,11,Other Person,0.761
+42,FrARVyykkCU__p001,12,0,1,Umpire,0.79
+42,FrARVyykkCU__p001,12,1,2,Other Person,0.953
+43,FrARVyykkCU__p002,12,0,1,Other Person,0.972
+43,FrARVyykkCU__p002,12,1,2,Umpire,0.991
+43,FrARVyykkCU__p002,12,2,3,Other Person,0.965
+43,FrARVyykkCU__p002,12,3,4,Non-Striker,0.973
+43,FrARVyykkCU__p002,12,4,5,Striker,0.948
+43,FrARVyykkCU__p002,12,5,6,Wicketkeeper,0.966
+44,FrARVyykkCU__p003,12,0,3,Non-Striker,0.958
+44,FrARVyykkCU__p003,12,1,4,Other Person,0.963
+44,FrARVyykkCU__p003,12,2,5,Umpire,0.999
+44,FrARVyykkCU__p003,12,3,6,Striker,0.947
+44,FrARVyykkCU__p003,12,4,8,Other Person,0.901
+44,FrARVyykkCU__p003,12,5,9,Wicketkeeper,0.597
+45,FrARVyykkCU__p004,12,0,1,Umpire,1.0
+45,FrARVyykkCU__p004,12,1,2,Striker,0.717
+45,FrARVyykkCU__p004,12,2,5,Other Person,0.946
+45,FrARVyykkCU__p004,12,3,6,Other Person,0.977
+45,FrARVyykkCU__p004,12,4,7,Non-Striker,0.971
+45,FrARVyykkCU__p004,12,5,8,Wicketkeeper,0.988
+46,FrARVyykkCU__p005,12,0,3,Other Person,0.5
+46,FrARVyykkCU__p005,12,1,4,Wicketkeeper,0.953
+46,FrARVyykkCU__p005,12,2,5,Other Person,0.98
+46,FrARVyykkCU__p005,12,3,6,Striker,0.98
+46,FrARVyykkCU__p005,12,4,7,Umpire,0.992

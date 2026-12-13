@@ -1,0 +1,30 @@
+{
+  "boundary": {
+    "n": 254,
+    "with_umpire_closeup": 0.10236220472440945,
+    "with_both_arms_measured": 0.9212598425196851,
+    "arms_out_ge5_frames": 0.011811023622047244,
+    "arms_out_ge8_frames": 0.0
+  },
+  "leg_bye": {
+    "n": 6,
+    "with_umpire_closeup": 0.0,
+    "with_both_arms_measured": 1.0,
+    "arms_out_ge5_frames": 0.0,
+    "arms_out_ge8_frames": 0.0
+  },
+  "no_event": {
+    "n": 340,
+    "with_umpire_closeup": 0.04411764705882353,
+    "with_both_arms_measured": 0.9352941176470588,
+    "arms_out_ge5_frames": 0.0058823529411764705,
+    "arms_out_ge8_frames": 0.0
+  },
+  "wide": {
+    "n": 67,
+    "with_umpire_closeup": 0.07462686567164178,
+    "with_both_arms_measured": 0.9253731343283582,
+    "arms_out_ge5_frames": 0.029850746268656716,
+    "arms_out_ge8_frames": 0.029850746268656716
+  }
+}

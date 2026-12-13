@@ -1,0 +1,23 @@
+{
+  "n": 127,
+  "with_ball": {
+    "macro_f1": 0.39245425337400763,
+    "accuracy": 0.5669291338582677
+  },
+  "without_ball": {
+    "macro_f1": 0.40831120344148397,
+    "accuracy": 0.5748031496062992
+  },
+  "changed": 13,
+  "fixed": 4,
+  "broken": 5,
+  "macro_f1_diff_cluster_bootstrap_95ci": [
+    -0.057453327922077885,
+    0.005292707768210704
+  ],
+  "accuracy_diff_cluster_bootstrap_95ci": [
+    -0.07317073170731708,
+    0.013071895424836557
+  ],
+  "note": "test comparison reported only; the ball variant was chosen by grouped CV before the test was scored (ball_decision_rule.txt)"
+}

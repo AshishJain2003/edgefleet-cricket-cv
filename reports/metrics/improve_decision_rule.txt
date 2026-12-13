@@ -1,0 +1,34 @@
+Decision rule for the error-fix round (written 2026-12-13 ~11:55 IST, BEFORE any of these variants was run).
+
+Goal: reduce the two main confusions seen in grouped CV on TRAIN (normal ball -> boundary 75x,
+normal ball -> wide 34x), without using the test set.
+
+Candidates (all on top of the current model: hgb, struct features incl. ball, depth 2):
+  V0  current model (reference)
+  V1  V0 + zs_* zero-shot CLIP concept features (fixed prompt list, scripts/make_zs_prompts.py)
+  V2  V1 with square-root class weights instead of fully "balanced" weights
+  +off  per-class decision offsets for WIDE and BOUNDARY only (leg bye has 6 clips: not tuned),
+        tuned by nested grouped CV (tuned on the other folds' out-of-fold probabilities only)
+
+Metric: grouped-CV macro-F1 on TRAIN (StratifiedGroupKFold by match/series), mean over seeds 0,1,2;
+paired cluster bootstrap over source groups (2000 resamples) for each candidate minus V0.
+
+Rule: a candidate is eligible only if its paired 95% CI lower bound is > 0 versus V0.
+Among eligible candidates, take the highest mean CV macro-F1. If none is eligible, keep V0.
+The model-config grid of train_event_clf.py is then re-run with the chosen feature set (same rule as
+before: simplest config within one standard error of the best).
+The held-out TEST set is scored ONCE with the final choice. This will be the 7th time the test set
+has been scored over the project; all earlier test numbers stay in the report.
+
+---------------------------------------------------------------------------------------------------
+ROUND 1 RESULT (eval/improve_cv.py -> improve_cv.json): no candidate eligible (all CIs include 0 or are
+below it), so V0 was kept. Observation from TRAIN CV only: the zs_* features raised boundary and
+no-event F1 (V1 seed 0: 0.745->0.775 and 0.706->0.724) but lowered wide F1 (0.497->0.431).
+Inspection of TRAIN no-event->boundary errors: mostly catches near the boundary rope.
+
+ROUND 2 (written 2026-12-13 ~12:40 IST, before running):
+  H   two-stage model. Stage A = V0 (4 classes) gives P(wide), P(leg_bye) and P(rest).
+      Stage B = binary boundary-vs-no-event model (same low-capacity hgb, depth 2) on V0 + zs_* features,
+      trained only on boundary/no-event clips of the training folds. P(boundary) = P_A(rest) * P_B(boundary).
+  Same folds, seeds (0,1,2), metric, bootstrap and eligibility rule as round 1 (paired 95% CI lower
+  bound > 0 versus V0). If H is not eligible, V0 stays. Test set still untouched until the end.

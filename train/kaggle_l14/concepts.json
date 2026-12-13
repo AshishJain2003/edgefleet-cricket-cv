@@ -1,0 +1,92 @@
+{
+ "catch": [
+  "a cricket fielder catching the ball",
+  "a fielder holding up the ball after taking a catch",
+  "a fielder diving forward to take a catch"
+ ],
+ "catch_at_rope": [
+  "a fielder taking a catch right next to the boundary rope",
+  "a fielder juggling the ball at the boundary rope"
+ ],
+ "fielders_celebrate": [
+  "cricket fielders running together to celebrate a wicket",
+  "a group of cricket players hugging in a huddle"
+ ],
+ "batter_walks_off": [
+  "a cricket batsman walking off the field after getting out",
+  "a batsman with his head down walking back to the pavilion"
+ ],
+ "umpire_out": [
+  "a cricket umpire raising his index finger to give a batsman out"
+ ],
+ "appeal": [
+  "cricket players appealing loudly to the umpire with arms raised"
+ ],
+ "stumps_broken": [
+  "cricket stumps broken with the bails flying off"
+ ],
+ "ball_over_rope": [
+  "a cricket ball rolling over the boundary rope",
+  "a cricket ball crossing the boundary rope"
+ ],
+ "rope_chase": [
+  "a fielder chasing the cricket ball towards the boundary rope",
+  "a fielder sliding to stop the ball at the boundary rope"
+ ],
+ "ball_in_crowd": [
+  "spectators in the stands catching a cricket ball",
+  "a cricket ball landing among spectators"
+ ],
+ "fielder_returns_ball": [
+  "a fielder throwing the ball back in from the outfield",
+  "a fielder picking up the cricket ball in the outfield"
+ ],
+ "crowd_cheer": [
+  "a cheering cricket crowd waving flags and banners"
+ ],
+ "batter_celebrates": [
+  "a batsman raising his bat to celebrate",
+  "two batsmen bumping gloves in the middle of the pitch"
+ ],
+ "batters_running": [
+  "two cricket batsmen running between the wickets",
+  "a batsman sprinting to reach the crease"
+ ],
+ "keeper_dive": [
+  "a wicketkeeper diving sideways to stop the ball"
+ ],
+ "keeper_collects_wide": [
+  "a wicketkeeper collecting the ball far wide of the stumps"
+ ],
+ "ball_wide_of_batter": [
+  "the cricket ball passing far outside the batsman's reach"
+ ],
+ "ball_hits_pad": [
+  "a cricket ball hitting the batsman's leg pad"
+ ],
+ "umpire_arms_out": [
+  "a cricket umpire with both arms stretched out horizontally"
+ ],
+ "umpire_waves_arm": [
+  "a cricket umpire waving one arm across his body"
+ ],
+ "umpire_arms_up": [
+  "a cricket umpire raising both arms straight above his head"
+ ],
+ "umpire_touches_knee": [
+  "a cricket umpire touching his raised knee"
+ ],
+ "bowler_frustrated": [
+  "a frustrated cricket bowler with hands on his head"
+ ],
+ "neutral_field": [
+  "a wide view of a cricket field from behind the bowler",
+  "a cricket bowler running in to bowl"
+ ],
+ "neutral_face": [
+  "a close-up of a cricket player's face"
+ ],
+ "neutral_stadium": [
+  "a wide view of a cricket stadium"
+ ]
+}

@@ -1,0 +1,22 @@
+CV table (top 6):
+  {'model': 'hgb', 'feats': 'struct', 'depth': 2}  macroF1=0.480 ± 0.057
+  {'model': 'hgb', 'feats': 'all', 'depth': 1}  macroF1=0.470 ± 0.033
+  {'model': 'logreg', 'feats': 'all', 'C': 1.0}  macroF1=0.465 ± 0.039
+  {'model': 'hgb', 'feats': 'struct', 'depth': 1}  macroF1=0.460 ± 0.052
+  {'model': 'logreg', 'feats': 'all', 'C': 0.3}  macroF1=0.458 ± 0.034
+  {'model': 'hgb', 'feats': 'all', 'depth': 2}  macroF1=0.456 ± 0.046
+chosen: {'model': 'hgb', 'feats': 'struct', 'depth': 2}
+temperature T=1.10; CV ECE before=0.065 after=0.063
+              precision    recall  f1-score   support
+
+        wide       0.40      0.51      0.45        67
+     leg_bye       0.00      0.00      0.00         6
+    boundary       0.70      0.78      0.74       254
+    no_event       0.74      0.64      0.69       340
+
+    accuracy                           0.67       667
+   macro avg       0.46      0.48      0.47       667
+weighted avg       0.69      0.67      0.68       667
+
+CV by source: {np.str_('frame_evidence'): {'n': 32, 'accuracy': 0.46875, 'macro_f1': 0.33031674208144796}, np.str_('hf'): {'n': 258, 'accuracy': 0.7713178294573644, 'macro_f1': 0.7089068825910931}, np.str_('kw'): {'n': 113, 'accuracy': 0.6194690265486725, 'macro_f1': 0.5788982259570494}, np.str_('lc'): {'n': 120, 'accuracy': 0.7, 'macro_f1': 0.5090909090909091}, np.str_('own'): {'n': 144, 'accuracy': 0.5625, 'macro_f1': 0.4529293407503847}}
+overfitting checks: {'train_macro_f1': 0.8196789288733458, 'cv_macro_f1': 0.46889082356470346, 'gap': 0.35078810530864235, 'permutation_null_mean': None, 'permutation_null_p95': None, 'permutation_p_value': None, 'n_permutations': 0}

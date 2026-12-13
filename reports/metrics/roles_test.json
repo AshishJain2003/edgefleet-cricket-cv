@@ -1,0 +1,38 @@
+{
+  "n_frames": 48,
+  "protocol": "visual verification of held-out test-match frames",
+  "per_role": {
+    "Striker": {
+      "tp": 41,
+      "fp": 0,
+      "fn": 2,
+      "precision": 1.0,
+      "recall": 0.9534883720930233,
+      "not_judgeable": 5
+    },
+    "Non-Striker": {
+      "tp": 36,
+      "fp": 1,
+      "fn": 7,
+      "precision": 0.972972972972973,
+      "recall": 0.8372093023255814,
+      "not_judgeable": 5
+    },
+    "Wicketkeeper": {
+      "tp": 44,
+      "fp": 2,
+      "fn": 0,
+      "precision": 0.9565217391304348,
+      "recall": 1.0,
+      "not_judgeable": 3
+    },
+    "Umpire": {
+      "tp": 40,
+      "fp": 2,
+      "fn": 6,
+      "precision": 0.9523809523809523,
+      "recall": 0.8695652173913043,
+      "not_judgeable": 1
+    }
+  }
+}

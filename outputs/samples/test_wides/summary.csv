@@ -1,0 +1,17 @@
+clip_id,video_id,truth,pred,confidence,p_wide,n_segments
+FrARVyykkCU__p000,FrARVyykkCU,wide,no_event,0.682,0.114,1
+mZtLJbC42e4__p000,mZtLJbC42e4,wide,wide,0.393,0.393,1
+mZtLJbC42e4__p003,mZtLJbC42e4,wide,no_event,0.396,0.175,1
+mZtLJbC42e4__p005,mZtLJbC42e4,wide,wide,0.724,0.724,1
+mZtLJbC42e4__p007,mZtLJbC42e4,wide,no_event,0.397,0.295,1
+mZtLJbC42e4__p011,mZtLJbC42e4,wide,boundary,0.415,0.166,1
+mZtLJbC42e4__p012,mZtLJbC42e4,wide,no_event,0.502,0.377,1
+mZtLJbC42e4__p018,mZtLJbC42e4,wide,leg_bye,0.417,0.411,1
+HOYf1akNS54__p006,HOYf1akNS54,wide,wide,0.732,0.732,1
+3jFTe0VAmH0__p008,3jFTe0VAmH0,wide,no_event,0.613,0.154,1
+3jFTe0VAmH0__p018,3jFTe0VAmH0,wide,boundary,0.673,0.079,1
+jNnIDu9UJ2Q__p014,jNnIDu9UJ2Q,wide,wide,0.748,0.748,1
+jNnIDu9UJ2Q__p018,jNnIDu9UJ2Q,wide,wide,0.799,0.799,1
+jNnIDu9UJ2Q__p034,jNnIDu9UJ2Q,wide,wide,0.493,0.493,1
+jNnIDu9UJ2Q__p092,jNnIDu9UJ2Q,wide,wide,0.687,0.687,1
+jNnIDu9UJ2Q__p097,jNnIDu9UJ2Q,wide,wide,0.726,0.726,1

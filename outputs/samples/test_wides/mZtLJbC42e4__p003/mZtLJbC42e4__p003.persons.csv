@@ -1,0 +1,310 @@
+frame_idx,timestamp_s,track_id,role,role_conf,det_conf,x1,y1,x2,y2,role_context
+0,0.0,1,Other Person,0.958,0.88,174.1,219.5,232.2,379.5,non_pitch_view
+0,0.0,2,Umpire,0.925,0.792,277.6,199.0,333.3,368.7,non_pitch_view
+0,0.0,3,Batter,0.988,0.716,385.4,175.9,462.3,333.6,non_pitch_view
+0,0.0,4,Other Person,0.85,0.63,383.5,91.8,427.8,141.3,non_pitch_view
+0,0.0,5,Batter,0.8,0.621,273.4,71.9,313.3,201.3,non_pitch_view
+0,0.0,6,Other Person,0.827,0.54,384.9,176.7,461.8,334.1,non_pitch_view
+0,0.0,7,Other Person,0.974,0.294,512.7,60.3,578.7,137.6,non_pitch_view
+1,0.04,1,Other Person,0.958,0.869,170.9,219.0,232.9,379.1,non_pitch_view
+1,0.04,2,Umpire,0.925,0.792,277.2,198.7,333.9,371.0,non_pitch_view
+1,0.04,4,Other Person,0.85,0.764,384.2,90.4,429.0,141.1,non_pitch_view
+1,0.04,5,Batter,0.8,0.562,273.1,70.9,313.4,201.2,non_pitch_view
+1,0.04,6,Other Person,0.827,0.862,384.2,176.7,463.5,335.4,non_pitch_view
+1,0.04,7,Other Person,0.974,0.441,514.0,54.6,581.8,137.0,non_pitch_view
+2,0.08,1,Other Person,0.958,0.883,168.1,217.9,238.5,382.5,non_pitch_view
+2,0.08,2,Umpire,0.925,0.82,276.6,198.5,334.0,374.2,non_pitch_view
+2,0.08,4,Other Person,0.85,0.837,384.8,88.8,430.8,140.3,non_pitch_view
+2,0.08,5,Batter,0.8,0.525,272.9,70.0,313.9,201.1,non_pitch_view
+2,0.08,6,Other Person,0.827,0.886,380.6,176.7,465.2,336.7,non_pitch_view
+3,0.12,1,Other Person,0.958,0.867,163.0,215.3,240.6,383.8,non_pitch_view
+3,0.12,2,Umpire,0.925,0.805,275.7,198.2,334.1,376.9,non_pitch_view
+3,0.12,4,Other Person,0.85,0.881,385.7,88.5,433.5,139.8,non_pitch_view
+3,0.12,5,Batter,0.8,0.449,272.6,69.1,313.9,201.4,non_pitch_view
+3,0.12,6,Other Person,0.827,0.858,377.3,176.4,466.0,341.5,non_pitch_view
+4,0.16,1,Other Person,0.958,0.812,160.0,211.2,241.6,375.0,non_pitch_view
+4,0.16,2,Umpire,0.925,0.809,275.4,198.7,334.2,379.3,non_pitch_view
+4,0.16,4,Other Person,0.85,0.851,387.3,87.5,435.1,139.1,non_pitch_view
+4,0.16,5,Batter,0.8,0.437,272.7,73.1,314.1,201.4,non_pitch_view
+4,0.16,6,Other Person,0.827,0.858,374.9,176.4,466.5,343.7,non_pitch_view
+5,0.2,1,Other Person,0.958,0.799,159.1,189.3,243.8,368.7,non_pitch_view
+5,0.2,2,Umpire,0.925,0.807,275.3,198.5,334.1,380.4,non_pitch_view
+5,0.2,4,Other Person,0.85,0.915,389.2,85.8,436.8,138.8,non_pitch_view
+5,0.2,5,Batter,0.8,0.64,272.1,74.8,314.1,202.3,non_pitch_view
+5,0.2,6,Other Person,0.827,0.703,373.0,176.5,466.6,347.0,non_pitch_view
+6,0.24,1,Other Person,0.958,0.643,156.5,179.9,244.2,367.9,non_pitch_view
+6,0.24,2,Umpire,0.925,0.786,273.0,198.5,334.8,382.0,non_pitch_view
+6,0.24,4,Other Person,0.85,0.915,390.2,85.0,438.9,138.2,non_pitch_view
+6,0.24,5,Batter,0.8,0.572,271.6,71.8,313.9,203.6,non_pitch_view
+6,0.24,6,Other Person,0.827,0.8,371.4,177.0,466.5,349.0,non_pitch_view
+7,0.28,1,Other Person,0.958,0.488,162.1,177.7,245.8,374.1,non_pitch_view
+7,0.28,2,Umpire,0.925,0.775,271.2,199.2,335.4,386.0,non_pitch_view
+7,0.28,4,Other Person,0.85,0.902,391.1,84.3,440.9,138.1,non_pitch_view
+7,0.28,5,Batter,0.8,0.488,271.3,70.1,313.9,204.5,non_pitch_view
+7,0.28,6,Other Person,0.827,0.802,369.0,177.6,466.4,352.6,non_pitch_view
+8,0.32,2,Umpire,0.925,0.787,269.9,198.9,335.8,389.9,non_pitch_view
+8,0.32,4,Other Person,0.85,0.915,393.2,83.0,443.2,138.1,non_pitch_view
+8,0.32,5,Batter,0.8,0.475,271.2,69.1,313.9,204.9,non_pitch_view
+8,0.32,6,Other Person,0.827,0.883,367.9,177.7,466.9,354.9,non_pitch_view
+9,0.36,2,Umpire,0.925,0.777,268.8,199.7,336.8,392.6,non_pitch_view
+9,0.36,4,Other Person,0.85,0.92,394.9,82.3,445.1,138.4,non_pitch_view
+9,0.36,5,Batter,0.8,0.326,271.0,69.0,314.5,205.5,non_pitch_view
+9,0.36,6,Other Person,0.827,0.891,367.8,178.0,466.9,356.8,non_pitch_view
+9,0.36,1,Other Person,0.958,0.341,172.4,179.9,244.6,372.5,non_pitch_view
+10,0.4,2,Umpire,0.925,0.788,268.2,201.1,337.6,397.0,non_pitch_view
+10,0.4,4,Other Person,0.85,0.917,395.9,81.4,446.9,138.0,non_pitch_view
+10,0.4,5,Batter,0.8,0.477,271.0,68.7,314.6,206.6,non_pitch_view
+10,0.4,6,Other Person,0.827,0.888,368.0,178.2,466.7,358.2,non_pitch_view
+11,0.44,2,Umpire,0.925,0.799,269.4,202.4,337.3,398.3,non_pitch_view
+11,0.44,4,Other Person,0.85,0.912,397.8,80.5,448.6,138.0,non_pitch_view
+11,0.44,5,Batter,0.8,0.725,270.6,65.8,314.2,208.6,non_pitch_view
+11,0.44,6,Other Person,0.827,0.883,368.0,178.3,466.6,358.4,non_pitch_view
+11,0.44,1,Other Person,0.958,0.323,180.4,176.3,250.9,346.3,non_pitch_view
+12,0.48,2,Umpire,0.925,0.816,268.5,202.1,337.3,401.2,non_pitch_view
+12,0.48,4,Other Person,0.85,0.914,399.3,80.5,450.3,138.1,non_pitch_view
+12,0.48,5,Batter,0.8,0.398,270.5,65.4,315.2,210.1,non_pitch_view
+12,0.48,6,Other Person,0.827,0.857,368.6,178.7,466.1,358.7,non_pitch_view
+12,0.48,1,Other Person,0.958,0.663,179.9,172.9,258.7,287.6,non_pitch_view
+13,0.52,2,Umpire,0.925,0.792,266.7,200.8,339.3,405.6,non_pitch_view
+13,0.52,4,Other Person,0.85,0.888,400.2,80.0,453.3,137.9,non_pitch_view
+13,0.52,5,Batter,0.8,0.418,269.9,58.9,316.4,212.1,non_pitch_view
+13,0.52,6,Other Person,0.827,0.815,368.6,178.9,465.6,362.1,non_pitch_view
+13,0.52,1,Other Person,0.958,0.563,175.5,161.2,259.7,329.4,non_pitch_view
+13,0.52,7,Other Person,0.974,0.467,549.7,51.0,591.3,131.0,non_pitch_view
+14,0.56,2,Umpire,0.925,0.789,265.5,202.1,341.9,411.5,non_pitch_view
+14,0.56,4,Other Person,0.85,0.912,401.4,78.8,455.7,138.2,non_pitch_view
+14,0.56,5,Batter,0.8,0.437,269.7,61.3,316.1,214.2,non_pitch_view
+14,0.56,6,Other Person,0.827,0.837,369.6,179.7,466.0,367.5,non_pitch_view
+14,0.56,1,Other Person,0.958,0.546,170.8,160.2,257.1,346.9,non_pitch_view
+15,0.6,2,Umpire,0.925,0.753,265.1,205.5,342.6,417.1,non_pitch_view
+15,0.6,4,Other Person,0.85,0.912,404.3,78.3,458.5,138.9,non_pitch_view
+15,0.6,5,Batter,0.8,0.327,269.4,64.4,315.6,216.1,non_pitch_view
+15,0.6,6,Other Person,0.827,0.76,371.7,180.3,466.1,372.4,non_pitch_view
+15,0.6,1,Other Person,0.958,0.562,171.0,155.7,251.2,354.2,non_pitch_view
+15,0.6,16,Batter,0.986,0.639,372.5,180.7,466.3,370.9,non_pitch_view
+16,0.64,2,Umpire,0.925,0.784,266.0,208.9,342.9,421.3,non_pitch_view
+16,0.64,4,Other Person,0.85,0.888,406.0,79.1,461.6,139.2,non_pitch_view
+16,0.64,5,Batter,0.8,0.295,269.3,68.1,316.0,218.2,non_pitch_view
+16,0.64,6,Other Person,0.827,0.663,373.5,180.9,466.5,378.0,non_pitch_view
+16,0.64,1,Other Person,0.958,0.234,169.9,150.2,245.1,340.1,non_pitch_view
+16,0.64,16,Batter,0.986,0.426,374.3,179.8,466.0,375.9,non_pitch_view
+17,0.68,2,Umpire,0.925,0.775,266.4,212.3,344.1,428.6,non_pitch_view
+17,0.68,4,Other Person,0.85,0.914,408.3,79.2,463.7,140.0,non_pitch_view
+17,0.68,5,Batter,0.8,0.223,268.2,63.5,319.2,220.7,non_pitch_view
+17,0.68,6,Other Person,0.827,0.278,377.2,182.3,466.8,381.6,non_pitch_view
+17,0.68,16,Batter,0.986,0.535,377.5,181.4,465.7,383.8,non_pitch_view
+18,0.72,2,Umpire,0.925,0.734,267.7,214.5,345.0,435.5,non_pitch_view
+18,0.72,4,Other Person,0.85,0.914,410.4,79.3,467.2,140.9,non_pitch_view
+18,0.72,1,Other Person,0.958,0.514,164.1,146.6,245.6,384.7,non_pitch_view
+19,0.76,2,Umpire,0.925,0.506,270.1,217.9,345.0,436.1,non_pitch_view
+19,0.76,4,Other Person,0.85,0.673,414.0,76.7,470.2,141.5,non_pitch_view
+19,0.76,1,Other Person,0.958,0.248,160.8,149.0,246.6,394.9,non_pitch_view
+19,0.76,6,Other Person,0.827,0.565,381.7,184.8,469.4,392.0,non_pitch_view
+20,0.8,2,Umpire,0.925,0.605,270.0,220.0,349.7,436.5,non_pitch_view
+20,0.8,4,Other Person,0.85,0.88,416.8,78.6,473.0,142.6,non_pitch_view
+20,0.8,1,Other Person,0.958,0.206,169.7,160.3,239.1,370.1,non_pitch_view
+20,0.8,6,Other Person,0.827,0.412,383.6,186.8,471.2,397.5,non_pitch_view
+20,0.8,5,Batter,0.8,0.274,268.1,63.8,320.0,227.3,non_pitch_view
+21,0.84,2,Umpire,0.925,0.733,269.7,221.6,351.4,434.0,non_pitch_view
+21,0.84,4,Other Person,0.85,0.925,420.2,79.5,476.6,143.9,non_pitch_view
+21,0.84,6,Other Person,0.827,0.328,387.0,187.2,475.4,403.9,non_pitch_view
+21,0.84,5,Batter,0.8,0.563,267.1,59.8,321.6,229.1,non_pitch_view
+22,0.88,2,Umpire,0.925,0.665,270.5,224.7,352.0,431.4,non_pitch_view
+22,0.88,4,Other Person,0.85,0.908,423.5,80.0,480.7,144.2,non_pitch_view
+22,0.88,6,Other Person,0.827,0.467,388.0,189.7,478.5,411.0,non_pitch_view
+22,0.88,5,Batter,0.8,0.631,266.8,59.7,322.8,232.4,non_pitch_view
+23,0.92,2,Umpire,0.925,0.68,270.6,226.0,354.4,443.8,non_pitch_view
+23,0.92,4,Other Person,0.85,0.881,427.0,81.3,485.8,145.3,non_pitch_view
+23,0.92,6,Other Person,0.827,0.61,390.5,193.1,480.9,417.2,non_pitch_view
+23,0.92,5,Batter,0.8,0.573,266.5,62.8,327.8,237.1,non_pitch_view
+23,0.92,20,Batter,0.564,0.388,390.8,192.4,480.9,418.4,non_pitch_view
+23,0.92,1,Other Person,0.958,0.65,165.9,192.5,238.9,407.3,non_pitch_view
+24,0.96,2,Umpire,0.925,0.305,272.3,228.8,354.6,447.2,non_pitch_view
+24,0.96,4,Other Person,0.85,0.853,430.3,82.1,490.2,146.8,non_pitch_view
+24,0.96,6,Other Person,0.827,0.617,393.4,196.4,482.5,422.1,non_pitch_view
+24,0.96,5,Batter,0.8,0.406,266.8,65.6,328.2,242.1,non_pitch_view
+24,0.96,20,Batter,0.564,0.338,393.8,196.4,482.2,421.7,non_pitch_view
+24,0.96,1,Other Person,0.958,0.65,167.5,199.6,241.7,413.8,non_pitch_view
+25,1.0,2,Umpire,0.925,0.528,273.5,235.1,355.3,449.8,non_pitch_view
+25,1.0,4,Other Person,0.85,0.666,434.4,82.7,495.3,148.7,non_pitch_view
+25,1.0,6,Other Person,0.827,0.467,396.8,199.4,484.4,431.5,non_pitch_view
+25,1.0,5,Batter,0.8,0.233,268.1,70.9,329.8,244.8,non_pitch_view
+25,1.0,20,Batter,0.564,0.348,396.7,198.7,484.0,430.2,non_pitch_view
+25,1.0,1,Other Person,0.958,0.482,167.3,204.3,250.6,423.1,non_pitch_view
+26,1.04,4,Other Person,0.85,0.857,437.7,82.3,502.4,151.0,non_pitch_view
+26,1.04,6,Other Person,0.827,0.298,399.4,200.3,486.7,436.4,non_pitch_view
+26,1.04,1,Other Person,0.958,0.202,165.7,178.4,257.1,430.9,non_pitch_view
+27,1.08,4,Other Person,0.85,0.799,442.0,81.1,506.7,153.2,non_pitch_view
+27,1.08,6,Other Person,0.827,0.657,403.0,202.2,489.5,434.0,non_pitch_view
+27,1.08,1,Other Person,0.958,0.508,161.4,208.2,252.0,436.8,non_pitch_view
+27,1.08,5,Batter,0.8,0.327,270.6,75.7,335.4,257.4,non_pitch_view
+28,1.12,4,Other Person,0.85,0.605,447.6,81.5,512.6,155.5,non_pitch_view
+28,1.12,6,Other Person,0.827,0.744,405.7,205.2,494.0,432.3,non_pitch_view
+28,1.12,1,Other Person,0.958,0.757,153.6,223.8,247.1,446.1,non_pitch_view
+28,1.12,5,Batter,0.8,0.392,267.2,79.0,336.7,260.8,non_pitch_view
+28,1.12,2,Umpire,0.925,0.547,273.3,246.9,357.6,450.6,non_pitch_view
+29,1.16,6,Other Person,0.827,0.726,409.2,208.6,500.7,440.3,non_pitch_view
+29,1.16,1,Other Person,0.958,0.632,155.7,229.1,248.3,455.4,non_pitch_view
+29,1.16,5,Batter,0.8,0.418,266.4,83.5,337.0,265.4,non_pitch_view
+29,1.16,22,Other Person,0.629,0.345,266.2,84.0,336.6,268.8,non_pitch_view
+29,1.16,2,Umpire,0.925,0.253,273.0,253.6,356.8,450.7,non_pitch_view
+30,1.2,6,Other Person,0.827,0.643,411.7,211.5,505.9,445.1,non_pitch_view
+30,1.2,1,Other Person,0.958,0.768,157.8,229.2,253.5,453.5,non_pitch_view
+30,1.2,5,Batter,0.8,0.785,266.0,86.8,338.5,272.1,non_pitch_view
+30,1.2,2,Umpire,0.925,0.276,271.2,260.1,355.7,451.7,non_pitch_view
+30,1.2,4,Other Person,0.85,0.496,454.0,81.9,524.0,159.4,non_pitch_view
+31,1.24,6,Other Person,0.827,0.787,412.9,215.6,510.4,449.6,non_pitch_view
+31,1.24,1,Other Person,0.958,0.316,149.3,227.8,256.5,453.5,non_pitch_view
+31,1.24,5,Batter,0.8,0.588,266.0,88.7,339.6,279.0,non_pitch_view
+31,1.24,2,Umpire,0.925,0.438,268.6,265.9,356.3,454.6,non_pitch_view
+32,1.28,6,Other Person,0.827,0.796,414.8,220.1,517.9,451.6,non_pitch_view
+32,1.28,1,Other Person,0.958,0.35,140.5,208.2,255.7,455.8,non_pitch_view
+32,1.28,5,Batter,0.8,0.722,265.4,93.6,342.4,287.0,non_pitch_view
+32,1.28,2,Umpire,0.925,0.24,266.0,271.4,356.2,452.5,non_pitch_view
+33,1.32,6,Other Person,0.827,0.791,417.2,224.4,525.0,448.7,non_pitch_view
+33,1.32,5,Batter,0.8,0.665,261.3,96.0,345.1,292.2,non_pitch_view
+34,1.36,6,Other Person,0.827,0.674,418.8,229.4,532.3,451.7,non_pitch_view
+34,1.36,5,Batter,0.8,0.811,260.8,98.4,350.8,294.3,non_pitch_view
+34,1.36,1,Other Person,0.958,0.564,118.5,177.3,256.3,433.9,non_pitch_view
+34,1.36,2,Umpire,0.925,0.362,262.0,284.3,357.7,455.3,non_pitch_view
+35,1.4,6,Other Person,0.827,0.731,420.6,234.4,540.6,453.3,non_pitch_view
+35,1.4,5,Batter,0.8,0.45,258.0,95.2,355.1,299.3,non_pitch_view
+35,1.4,1,Other Person,0.958,0.465,106.0,182.3,254.6,425.2,non_pitch_view
+35,1.4,2,Umpire,0.925,0.468,258.2,292.5,358.7,455.5,non_pitch_view
+36,1.44,6,Other Person,0.827,0.787,420.3,240.8,547.3,454.1,non_pitch_view
+36,1.44,5,Batter,0.8,0.313,256.9,93.0,354.9,331.4,non_pitch_view
+36,1.44,1,Other Person,0.958,0.751,98.0,212.1,255.2,443.7,non_pitch_view
+36,1.44,2,Umpire,0.925,0.831,253.1,293.8,356.8,456.2,non_pitch_view
+37,1.48,6,Other Person,0.827,0.866,418.3,247.8,552.0,454.5,non_pitch_view
+37,1.48,5,Batter,0.8,0.551,248.4,90.1,354.9,325.5,non_pitch_view
+37,1.48,1,Other Person,0.958,0.819,74.6,236.7,255.6,450.5,non_pitch_view
+37,1.48,2,Umpire,0.925,0.719,245.1,308.8,354.0,457.4,non_pitch_view
+38,1.52,6,Other Person,0.827,0.766,410.9,257.0,558.2,454.5,non_pitch_view
+38,1.52,5,Batter,0.8,0.431,239.9,101.7,355.3,327.4,non_pitch_view
+38,1.52,1,Other Person,0.958,0.85,62.0,248.8,255.4,454.8,non_pitch_view
+38,1.52,2,Umpire,0.925,0.619,237.9,319.4,350.3,457.4,non_pitch_view
+39,1.56,6,Other Person,0.827,0.813,408.6,266.0,558.6,459.4,non_pitch_view
+39,1.56,5,Batter,0.8,0.643,227.5,104.3,366.4,339.9,non_pitch_view
+39,1.56,1,Other Person,0.958,0.891,50.2,260.6,252.5,459.9,non_pitch_view
+39,1.56,2,Umpire,0.925,0.395,224.0,335.9,341.9,462.3,non_pitch_view
+40,1.6,5,Batter,0.8,0.548,217.3,105.8,375.8,350.8,non_pitch_view
+40,1.6,1,Other Person,0.958,0.807,56.8,264.4,255.2,456.0,non_pitch_view
+41,1.64,5,Batter,0.8,0.563,212.2,102.1,402.4,327.5,non_pitch_view
+41,1.64,1,Other Person,0.958,0.454,60.3,264.7,271.5,454.8,non_pitch_view
+41,1.64,6,Other Person,0.827,0.557,399.9,273.6,561.0,456.5,non_pitch_view
+42,1.68,5,Batter,0.8,0.688,207.1,99.8,411.0,309.6,non_pitch_view
+42,1.68,1,Other Person,0.958,0.557,57.1,258.7,269.5,454.9,non_pitch_view
+42,1.68,34,Other Person,0.804,0.472,62.2,254.8,274.9,455.1,non_pitch_view
+42,1.68,6,Other Person,0.827,0.642,399.9,276.8,563.2,455.5,non_pitch_view
+43,1.72,5,Batter,0.8,0.67,197.1,96.5,438.5,300.0,non_pitch_view
+43,1.72,6,Other Person,0.827,0.463,406.7,278.4,566.9,455.0,non_pitch_view
+44,1.76,5,Batter,0.8,0.675,190.4,98.0,422.4,291.6,non_pitch_view
+44,1.76,6,Other Person,0.827,0.598,411.3,282.7,572.6,456.0,non_pitch_view
+44,1.76,1,Other Person,0.958,0.483,38.5,246.3,212.1,454.8,non_pitch_view
+45,1.8,5,Batter,0.8,0.612,182.7,99.1,402.7,271.8,non_pitch_view
+45,1.8,6,Other Person,0.827,0.689,407.1,286.9,574.0,456.3,non_pitch_view
+45,1.8,1,Other Person,0.958,0.259,35.1,243.6,186.5,456.8,non_pitch_view
+46,1.84,5,Batter,0.8,0.493,168.1,100.4,354.1,300.2,non_pitch_view
+46,1.84,6,Other Person,0.827,0.763,400.6,289.4,569.1,456.9,non_pitch_view
+47,1.88,5,Batter,0.8,0.678,160.9,104.2,330.1,317.2,non_pitch_view
+47,1.88,6,Other Person,0.827,0.731,398.5,291.2,562.8,456.7,non_pitch_view
+48,1.92,5,Batter,0.8,0.631,160.1,107.0,311.6,331.3,non_pitch_view
+48,1.92,6,Other Person,0.827,0.755,398.0,291.9,560.0,456.4,non_pitch_view
+49,1.96,5,Batter,0.8,0.689,165.1,104.8,301.7,332.7,non_pitch_view
+49,1.96,6,Other Person,0.827,0.733,400.6,292.1,563.1,455.7,non_pitch_view
+50,2.0,5,Batter,0.8,0.734,167.1,62.0,296.1,327.8,non_pitch_view
+50,2.0,6,Other Person,0.827,0.789,399.6,291.7,563.2,455.0,non_pitch_view
+51,2.04,5,Batter,0.8,0.734,154.9,78.4,283.7,328.4,non_pitch_view
+51,2.04,6,Other Person,0.827,0.757,393.5,294.8,555.7,457.4,non_pitch_view
+51,2.04,34,Other Person,0.804,0.483,33.8,256.3,173.1,457.7,non_pitch_view
+52,2.08,5,Batter,0.8,0.245,138.1,87.0,264.0,340.1,non_pitch_view
+52,2.08,6,Other Person,0.827,0.75,377.1,298.5,537.7,456.2,non_pitch_view
+53,2.12,5,Batter,0.8,0.662,122.1,92.7,243.6,321.4,non_pitch_view
+53,2.12,6,Other Person,0.827,0.779,355.6,301.9,516.1,456.1,non_pitch_view
+54,2.16,5,Batter,0.8,0.818,104.3,93.3,225.1,317.7,non_pitch_view
+54,2.16,6,Other Person,0.827,0.869,338.2,304.1,494.4,455.7,non_pitch_view
+55,2.2,5,Batter,0.8,0.796,73.4,93.0,208.9,318.1,non_pitch_view
+55,2.2,6,Other Person,0.827,0.879,319.6,305.5,476.2,455.7,non_pitch_view
+56,2.24,5,Batter,0.8,0.75,42.5,101.1,190.8,323.9,non_pitch_view
+56,2.24,6,Other Person,0.827,0.732,312.0,308.9,458.2,455.6,non_pitch_view
+57,2.28,5,Batter,0.8,0.745,24.8,119.6,167.3,330.0,non_pitch_view
+57,2.28,6,Other Person,0.827,0.374,286.9,310.7,434.8,455.5,non_pitch_view
+58,2.32,6,Other Person,0.827,0.595,262.9,311.8,406.9,455.5,non_pitch_view
+59,2.36,6,Other Person,0.827,0.658,241.9,318.0,369.4,455.6,non_pitch_view
+60,2.4,6,Other Person,0.827,0.639,195.9,320.8,331.3,456.2,non_pitch_view
+60,2.4,37,Umpire,0.957,0.429,193.5,320.2,331.6,456.8,non_pitch_view
+61,2.44,37,Umpire,0.957,0.55,168.8,331.5,303.6,456.5,non_pitch_view
+62,2.48,37,Umpire,0.957,0.512,136.2,349.5,266.4,456.4,non_pitch_view
+63,2.52,39,Other Person,0.873,0.718,228.9,43.4,479.4,297.1,non_pitch_view
+64,2.56,39,Other Person,0.873,0.736,229.1,46.6,488.9,304.6,non_pitch_view
+65,2.6,39,Other Person,0.873,0.676,239.0,47.4,501.6,312.5,non_pitch_view
+66,2.64,39,Other Person,0.873,0.776,250.9,47.9,512.4,319.3,non_pitch_view
+67,2.68,39,Other Person,0.873,0.666,254.7,48.3,513.6,326.0,non_pitch_view
+67,2.68,40,Other Person,0.816,0.344,159.2,393.9,214.7,455.3,non_pitch_view
+68,2.72,39,Other Person,0.873,0.687,255.2,48.7,490.1,334.0,non_pitch_view
+68,2.72,40,Other Person,0.816,0.339,159.0,397.2,214.6,455.9,non_pitch_view
+69,2.76,39,Other Person,0.873,0.717,249.4,47.5,495.3,341.2,non_pitch_view
+69,2.76,40,Other Person,0.816,0.377,156.1,400.8,213.2,455.5,non_pitch_view
+70,2.8,39,Other Person,0.873,0.771,246.1,49.6,481.2,348.9,non_pitch_view
+70,2.8,40,Other Person,0.816,0.311,154.4,405.2,210.9,455.2,non_pitch_view
+71,2.84,39,Other Person,0.873,0.797,248.0,52.4,463.3,354.9,non_pitch_view
+71,2.84,40,Other Person,0.816,0.566,152.1,409.6,208.0,454.5,non_pitch_view
+72,2.88,39,Other Person,0.873,0.832,240.0,57.0,448.1,362.3,non_pitch_view
+72,2.88,40,Other Person,0.816,0.582,151.7,416.2,206.8,455.6,non_pitch_view
+73,2.92,39,Other Person,0.873,0.847,239.4,58.4,437.1,366.1,non_pitch_view
+73,2.92,40,Other Person,0.816,0.423,152.1,422.2,207.2,455.0,non_pitch_view
+74,2.96,39,Other Person,0.873,0.854,236.3,57.2,426.0,369.6,non_pitch_view
+74,2.96,40,Other Person,0.816,0.36,151.1,426.0,207.2,454.8,non_pitch_view
+75,3.0,39,Other Person,0.873,0.823,226.3,56.5,415.3,374.3,non_pitch_view
+75,3.0,40,Other Person,0.816,0.302,151.7,429.0,207.7,455.0,non_pitch_view
+76,3.04,39,Other Person,0.873,0.832,224.2,57.2,403.6,376.3,non_pitch_view
+77,3.08,39,Other Person,0.873,0.781,221.8,56.1,387.9,377.8,non_pitch_view
+78,3.12,39,Other Person,0.873,0.834,219.8,52.6,376.0,380.1,non_pitch_view
+79,3.16,39,Other Person,0.873,0.84,218.4,49.1,361.7,380.4,non_pitch_view
+80,3.2,39,Other Person,0.873,0.743,216.0,48.0,353.7,381.3,non_pitch_view
+81,3.24,39,Other Person,0.873,0.578,210.8,47.8,354.0,384.3,non_pitch_view
+82,3.28,39,Other Person,0.873,0.682,209.1,50.2,341.2,386.3,non_pitch_view
+83,3.32,39,Other Person,0.873,0.356,204.5,54.8,342.2,387.8,non_pitch_view
+84,3.36,39,Other Person,0.873,0.392,202.6,59.1,326.8,389.4,non_pitch_view
+85,3.4,39,Other Person,0.873,0.448,199.8,60.7,323.2,393.7,non_pitch_view
+86,3.44,39,Other Person,0.873,0.29,196.6,62.6,315.2,396.3,non_pitch_view
+87,3.48,39,Other Person,0.873,0.547,191.8,64.6,310.0,398.0,non_pitch_view
+88,3.52,39,Other Person,0.873,0.291,187.5,63.8,327.6,403.2,non_pitch_view
+89,3.56,39,Other Person,0.873,0.225,182.9,64.0,334.5,402.9,non_pitch_view
+90,3.6,39,Other Person,0.873,0.589,182.0,63.4,345.2,400.9,non_pitch_view
+91,3.64,39,Other Person,0.873,0.692,184.2,65.7,346.5,399.1,non_pitch_view
+92,3.68,39,Other Person,0.873,0.661,184.2,64.8,349.9,398.4,non_pitch_view
+93,3.72,39,Other Person,0.873,0.623,182.9,61.6,350.5,397.9,non_pitch_view
+94,3.76,39,Other Person,0.873,0.501,179.9,58.8,351.3,397.4,non_pitch_view
+95,3.8,39,Other Person,0.873,0.387,178.1,58.4,357.7,398.4,non_pitch_view
+96,3.84,39,Other Person,0.873,0.449,179.2,55.2,358.0,398.1,non_pitch_view
+97,3.88,39,Other Person,0.873,0.473,180.7,60.4,350.5,397.8,non_pitch_view
+98,3.92,39,Other Person,0.873,0.28,181.4,64.3,346.4,397.8,non_pitch_view
+99,3.96,39,Other Person,0.873,0.317,179.4,65.0,331.1,398.1,non_pitch_view
+100,4.0,39,Other Person,0.873,0.334,180.9,61.6,321.3,397.2,non_pitch_view
+101,4.04,39,Other Person,0.873,0.689,180.6,60.3,314.8,397.2,non_pitch_view
+102,4.08,41,Batter,0.837,0.313,106.9,16.9,430.9,449.1,non_pitch_view
+102,4.08,42,Batter,0.693,0.268,112.2,15.2,430.6,445.1,non_pitch_view
+103,4.12,41,Batter,0.837,0.251,101.4,19.6,426.2,455.4,non_pitch_view
+103,4.12,42,Batter,0.693,0.239,102.4,17.8,432.2,454.9,non_pitch_view
+105,4.2,41,Batter,0.837,0.269,102.7,16.2,412.0,466.9,non_pitch_view
+106,4.24,41,Batter,0.837,0.394,101.3,13.5,412.3,471.9,non_pitch_view
+107,4.28,41,Batter,0.837,0.423,92.5,23.9,413.4,470.1,non_pitch_view
+107,4.28,44,Umpire,0.738,0.39,98.5,18.0,413.0,475.0,non_pitch_view
+108,4.32,41,Batter,0.837,0.394,86.8,27.2,413.1,467.9,non_pitch_view
+108,4.32,44,Umpire,0.738,0.32,101.1,20.0,410.5,474.6,non_pitch_view
+109,4.36,41,Batter,0.837,0.279,90.4,25.7,413.5,468.4,non_pitch_view
+110,4.4,41,Batter,0.837,0.293,98.7,23.9,417.5,469.0,non_pitch_view
+111,4.44,41,Batter,0.837,0.381,112.3,25.9,414.5,470.0,non_pitch_view
+112,4.48,41,Batter,0.837,0.413,124.3,25.6,409.0,469.3,non_pitch_view
+113,4.52,41,Batter,0.837,0.374,122.8,26.9,406.5,472.0,non_pitch_view
+114,4.56,41,Batter,0.837,0.416,126.3,27.1,401.4,474.7,non_pitch_view
+115,4.6,41,Batter,0.837,0.469,128.0,26.0,395.4,474.3,non_pitch_view
+116,4.64,41,Batter,0.837,0.401,128.7,20.7,395.4,471.4,non_pitch_view
+117,4.68,41,Batter,0.837,0.363,129.0,22.4,393.6,469.1,non_pitch_view
+118,4.72,41,Batter,0.837,0.339,116.2,32.5,392.4,462.9,non_pitch_view
+119,4.76,41,Batter,0.837,0.453,119.9,30.5,388.5,467.1,non_pitch_view
+120,4.8,41,Batter,0.837,0.437,121.5,30.2,393.3,467.1,non_pitch_view
+121,4.84,41,Batter,0.837,0.53,119.4,27.0,394.3,464.2,non_pitch_view
+122,4.88,41,Batter,0.837,0.554,115.7,26.2,398.2,461.5,non_pitch_view
+123,4.92,41,Batter,0.837,0.599,121.7,20.3,399.9,456.7,non_pitch_view

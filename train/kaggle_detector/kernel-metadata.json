@@ -1,0 +1,13 @@
+{
+  "id": "ashishjain941/edgefleet-cricket-detector",
+  "title": "edgefleet-cricket-detector",
+  "code_file": "train_detector.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_internet": true,
+  "dataset_sources": ["ashishjain941/edgefleet-cricket-det"],
+  "competition_sources": [],
+  "kernel_sources": []
+}

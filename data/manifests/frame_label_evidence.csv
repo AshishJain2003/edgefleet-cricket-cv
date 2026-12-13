@@ -1,0 +1,228 @@
+video_id,proposal_id,label,sublabel,evidence
+SGARrDOLD2E,0,skip,,intro graphics
+SGARrDOLD2E,1,skip,,intro graphics
+SGARrDOLD2E,2,skip,,intro graphics
+SGARrDOLD2E,3,wide,,score 0-0 -> 1-0 overs 0.0 unchanged; umpire wide signal at end
+SGARrDOLD2E,4,wide,,score 1-0 -> 2-0 overs 0.0 unchanged; umpire wide signal in next shot
+SGARrDOLD2E,5,skip,,umpire close-up (wide signal)
+SGARrDOLD2E,6,wide,,score 2-0 -> 4-0 overs 0.0 unchanged; ticker shows 4 WD (may hold 2 wides)
+SGARrDOLD2E,7,skip,,umpire close-up (wide signal); delivery not shown
+SGARrDOLD2E,8,skip,,players close-up
+SGARrDOLD2E,9,skip,,dugout
+SGARrDOLD2E,10,skip,,dugout
+SGARrDOLD2E,11,no_event,,first legal ball: overs 0.0 -> 0.1 with score unchanged 5-0 (dot)
+SGARrDOLD2E,12,skip,,fielding aftermath of previous ball
+SGARrDOLD2E,13,no_event,,5-0 (0.1) -> 6-0 (0.2): legal ball one run
+SGARrDOLD2E,14,skip,,fielder walking
+SGARrDOLD2E,15,boundary,six,8-0 (0.4) -> 14-0 (0.5): six; ball hit high into the night
+SGARrDOLD2E,16,skip,,crowd/camera
+SGARrDOLD2E,17,no_event,,14-0 -> 14-1: caught (wicket) next shots show catch
+SGARrDOLD2E,18,skip,,catch continuation
+SGARrDOLD2E,19,skip,,celebration
+SGARrDOLD2E,20,skip,,batter close-up
+SGARrDOLD2E,21,skip,,bowler close-up
+2oMdRb6AoFc,0,skip,,bowler close-up run-up (delivery shown in next shot)
+2oMdRb6AoFc,1,wide,,0/0 -> 0/1 with overs 0 unchanged; ticker 1st entry 0wd; keeper dives in next shot
+2oMdRb6AoFc,2,skip,,keeper dive continuation
+2oMdRb6AoFc,3,wide,,0/1 -> 0/2 overs 0 unchanged; ticker 2nd entry 0wd
+2oMdRb6AoFc,4,wide,,0/2 -> 0/3 overs 0 unchanged; ticker 3rd entry 0wd; umpire signal next shot
+2oMdRb6AoFc,5,skip,,bowler/umpire close-up (wide signal)
+2oMdRb6AoFc,6,no_event,,0/3 (0) -> 0/4 (0.1) then 0.2 dot: legal balls (1 run; dot)
+2oMdRb6AoFc,7,no_event,,0/4 (0.2) -> 0/5 (0.3): legal ball one run
+2oMdRb6AoFc,8,wide,,0/5 -> 0/6 with overs 0.3 unchanged; ticker adds 0wd; keeper dives
+2oMdRb6AoFc,9,no_event,,0/6 0.3 -> 0.4 no run: dot
+2oMdRb6AoFc,10,wide,,0/6 -> 0/7 with overs 0.4 unchanged; ticker adds 0wd; keeper dives
+2oMdRb6AoFc,11,no_event,,0/7 0.4 -> 0.5 no run: dot
+2oMdRb6AoFc,12,no_event,,0/7 0.5 -> 1.0 no run: dot (over complete)
+2oMdRb6AoFc,13,skip,,advert
+2oMdRb6AoFc,14,skip,,advert
+oafwl7Fst-0,0,wide,,3/105 -> 3/106 with 30 balls left unchanged; umpire wide signal next shot; ticker 1st 0wd
+oafwl7Fst-0,1,skip,,umpire close-up (wide signal)
+oafwl7Fst-0,2,skip,,bowler close-up
+oafwl7Fst-0,3,no_event,,no-ball: 3/106 -> 3/107 and FREE HIT banner next ball; ticker 0nb [no-ball]
+oafwl7Fst-0,4,skip,,umpire/bowler close-up
+oafwl7Fst-0,5,skip,,batter/bowler close-up
+oafwl7Fst-0,6,no_event,,free hit: overs 13 -> 13.1 score unchanged (dot); ticker 0
+oafwl7Fst-0,7,skip,,close-ups and replay
+oafwl7Fst-0,8,wide,,3/107 -> 3/108 overs 13.1 unchanged; extras WD 3; umpire wide signal next shot
+oafwl7Fst-0,9,skip,,umpire wide signal / bowler close-up
+oafwl7Fst-0,10,skip,,bowler close-up
+oafwl7Fst-0,11,wide,,3/108 -> 3/109 overs 13.1 unchanged; balls left 29 unchanged; extras WD 4
+oafwl7Fst-0,12,skip,,bowler close-up
+oafwl7Fst-0,13,no_event,,wicket: Faulkner caught next shots; 3/109 -> 4/109 overs 13.1 -> 13.2
+oafwl7Fst-0,14,skip,,ball in the air (continuation)
+oafwl7Fst-0,15,skip,,catch / celebration
+oafwl7Fst-0,16,no_event,,4/109 (13.2) -> 4/110 (13.3): one run
+oafwl7Fst-0,17,skip,,fielding continuation
+oafwl7Fst-0,18,skip,,fielding continuation
+oafwl7Fst-0,19,skip,,players close-up
+oafwl7Fst-0,20,skip,,players walking
+oafwl7Fst-0,21,no_event,,4/110 (13.3) -> 4/111 (13.4): one run
+oafwl7Fst-0,22,skip,,running continuation
+oafwl7Fst-0,23,skip,,fielder close-up
+oafwl7Fst-0,24,wide,,4/111 -> 4/112 overs 13.4 unchanged; balls left 26 unchanged; extras WD 5; keeper dives
+oafwl7Fst-0,25,skip,,umpire/bowler close-up
+oafwl7Fst-0,26,no_event,,13.4 -> 13.5 score unchanged: dot
+oafwl7Fst-0,27,skip,,close-ups
+oafwl7Fst-0,28,no_event,,4/112 (13.5) -> 4/113 (14.0): one run
+oafwl7Fst-0,29,skip,,fielding continuation
+oafwl7Fst-0,30,skip,,end of over
+oafwl7Fst-0,31,skip,,bowler close-up
+luMABsYdznE,0,hard_case,,looks like a big wide (batter leaves; ball runs to boundary behind) but scoreboard never updates and no clear umpire signal: unconfirmed
+luMABsYdznE,1,skip,,ball to boundary / bowler close-up
+luMABsYdznE,2,skip,,umpire walking (no clear signal)
+luMABsYdznE,3,skip,,crowd
+luMABsYdznE,4,skip,,players/umpire close-up
+luMABsYdznE,5,replay,,replay of previous delivery from another angle
+luMABsYdznE,6,skip,,close-ups
+luMABsYdznE,7,hard_case,,second similar big ball (20.3) to boundary; no scoreboard change within clip and no clear signal: unconfirmed
+luMABsYdznE,8,skip,,ball to boundary
+luMABsYdznE,9,skip,,umpire (no clear signal)
+luMABsYdznE,10,skip,,crowd
+luMABsYdznE,11,skip,,bowler close-up
+luMABsYdznE,12,skip,,crowd
+luMABsYdznE,13,hard_case,,third delivery; outcome not readable (score jumps across a cut)
+mZtLJbC42e4,0,wide,,1st ball: overs 3 -> 3 unchanged (zoomed scoreboard); umpire two-arm wide signal at end; Boswell over has no no-balls
+mZtLJbC42e4,1,hard_case,,2nd ball legal (overs 3 -> 3.1) but hit to the outfield; cannot tell runs vs boundary
+mZtLJbC42e4,2,skip,,fielder in outfield (continuation)
+mZtLJbC42e4,3,wide,,3rd ball: overs 3.1 unchanged; umpire two-arm wide signal in next shot
+mZtLJbC42e4,4,skip,,umpire close-up (wide signal)
+mZtLJbC42e4,5,wide,,4th ball: overs 3.1 unchanged; batter leaves; no no-balls in this over
+mZtLJbC42e4,6,skip,,umpire and bowler close-up
+mZtLJbC42e4,7,wide,,5th ball: overs 3.1 unchanged; keeper dives
+mZtLJbC42e4,8,skip,,ground wide shot
+mZtLJbC42e4,9,skip,,bowler close-up
+mZtLJbC42e4,10,skip,,ground wide shot
+mZtLJbC42e4,11,wide,,6th ball: overs 3.1 unchanged
+mZtLJbC42e4,12,wide,,7th ball: overs 3.1 unchanged; umpire two-arm wide signal at end
+mZtLJbC42e4,13,skip,,bowler close-up
+mZtLJbC42e4,14,skip,,player close-up
+mZtLJbC42e4,15,hard_case,,8th and 9th balls in one clip; overs 3.1 -> 3.2 so one legal and one wide: mixed
+mZtLJbC42e4,16,no_event,,10th ball: overs 3.2 -> 3.3 legal; batter defends
+mZtLJbC42e4,17,skip,,bowler close-up with extras graphic
+mZtLJbC42e4,18,wide,,11th ball: overs 3.3 unchanged; keeper dives
+mZtLJbC42e4,19,skip,,umpire/bowler close-up
+mZtLJbC42e4,20,hard_case,,13th ball; overs jump 3.3 -> 4 across a cut (balls skipped): outcome not readable
+HOYf1akNS54,0,boundary,six,7/183 (19) -> 7/189 (19.1); Burns 23 -> 29; ball into crowd
+HOYf1akNS54,1,skip,,crowd (ball in stands)
+HOYf1akNS54,2,boundary,six,7/189 (19.1) -> 7/195 (19.2); Burns 29 -> 35; ball into crowd
+HOYf1akNS54,3,skip,,crowd
+HOYf1akNS54,4,no_event,,caught: 7/195 (19.2) -> 8/195 (19.3)
+HOYf1akNS54,5,skip,,catch continuation
+HOYf1akNS54,6,wide,,8/195 -> 8/196 with 19.3 unchanged and 3 balls left unchanged; umpire two-arm wide signal in next shot
+HOYf1akNS54,7,skip,,umpire wide signal (pitch view
+HOYf1akNS54,8,skip,,bowler close-up
+HOYf1akNS54,9,no_event,,run out: 8/196 (19.3) -> 9/196 (19.4)
+HOYf1akNS54,10,skip,,fielding continuation
+HOYf1akNS54,11,skip,,run-out replay
+HOYf1akNS54,12,skip,,batter walking off
+HOYf1akNS54,13,no_event,,dot: 3 to win off 2 -> off 1
+HOYf1akNS54,14,skip,,between balls
+HOYf1akNS54,15,skip,,close-ups
+HOYf1akNS54,16,no_event,,last ball: score stays 9/197 and fielding side celebrates (dot)
+HOYf1akNS54,17,skip,,run-out attempt continuation
+HOYf1akNS54,18,skip,,players close-up
+HOYf1akNS54,19,skip,,umpire close-up
+HOYf1akNS54,20,skip,,dugout
+HOYf1akNS54,21,skip,,celebration
+3jFTe0VAmH0,0,skip,,channel intro
+3jFTe0VAmH0,1,skip,,channel intro
+3jFTe0VAmH0,2,skip,,batter close-up then wide shot; delivery not clearly shown
+3jFTe0VAmH0,3,skip,,umpire one-arm signal (not wide)
+3jFTe0VAmH0,4,skip,,batter close-ups / new batter graphic
+3jFTe0VAmH0,5,skip,,field wide shot
+3jFTe0VAmH0,6,no_event,,delivery; score 199/9 unchanged afterwards
+3jFTe0VAmH0,7,skip,,bowler close-up
+3jFTe0VAmH0,8,wide,,199/9 -> 200/9 with umpire two-arm wide signal in next shot
+3jFTe0VAmH0,9,skip,,umpire wide signal close-up
+3jFTe0VAmH0,10,skip,,bowler close-up
+3jFTe0VAmH0,11,skip,,dressing room
+3jFTe0VAmH0,12,skip,,field wide shot (no clear delivery)
+3jFTe0VAmH0,13,skip,,bowler close-up
+3jFTe0VAmH0,14,no_event,,delivery fielded; score 200/9 unchanged
+3jFTe0VAmH0,15,skip,,fielding continuation
+3jFTe0VAmH0,16,skip,,field
+3jFTe0VAmH0,17,skip,,bowler close-up with career graphic
+3jFTe0VAmH0,18,wide,,200/9 -> 201/9 with umpire two-arm wide signal in next shot
+3jFTe0VAmH0,19,skip,,umpire wide signal close-up
+3jFTe0VAmH0,20,skip,,bowler close-up
+3jFTe0VAmH0,21,skip,,players walking
+3jFTe0VAmH0,22,skip,,bowler close-up
+3jFTe0VAmH0,23,skip,,bowler close-up
+3jFTe0VAmH0,24,skip,,batter close-up
+3jFTe0VAmH0,25,skip,,batter close-up
+3jFTe0VAmH0,26,no_event,,delivery; score 201/9 unchanged afterwards; no signal
+3jFTe0VAmH0,27,skip,,umpire and players
+3jFTe0VAmH0,28,skip,,umpire/batter close-ups; delivery only at the very end
+3jFTe0VAmH0,29,hard_case,,far view; 201/9 -> 203/9 (2 runs) of unclear kind
+3jFTe0VAmH0,30,skip,,field
+3jFTe0VAmH0,31,skip,,bowler close-up
+3jFTe0VAmH0,32,skip,,batter close-up / bowling records graphic
+3jFTe0VAmH0,33,skip,,bowler close-up
+3jFTe0VAmH0,34,boundary,four,203/9 -> 207/9; ball chased to the rope; umpire boundary signal next shot
+3jFTe0VAmH0,35,skip,,ball to boundary (continuation)
+3jFTe0VAmH0,36,hard_case,,umpire boundary signal then next delivery in one clip: mixed
+3jFTe0VAmH0,37,skip,,appeal close-up
+3jFTe0VAmH0,38,skip,,umpire / bowler close-up
+3jFTe0VAmH0,39,skip,,close-ups and replay
+3jFTe0VAmH0,40,skip,,bowler close-up
+3jFTe0VAmH0,41,skip,,field wide shot
+3jFTe0VAmH0,42,skip,,bowler close-up
+3jFTe0VAmH0,43,skip,,bowler close-up
+3jFTe0VAmH0,44,skip,,fielder close-up
+3jFTe0VAmH0,45,skip,,bowler close-up
+3jFTe0VAmH0,46,skip,,field wide shot
+3jFTe0VAmH0,47,no_event,,final wicket (caught close in); innings ends at 207
+3jFTe0VAmH0,48,skip,,celebration
+WL_MN13h7EA,0,skip,,title close-up
+WL_MN13h7EA,1,skip,,ground wide shot before play
+WL_MN13h7EA,2,skip,,bowler close-up with name graphic
+WL_MN13h7EA,3,skip,,ground wide shot before play
+WL_MN13h7EA,4,skip,,umpire close-up
+WL_MN13h7EA,5,skip,,bowler/batter close-ups
+WL_MN13h7EA,6,wide,,first ball goes to slip; umpire two-arm wide signal at end; AUS 0/0 -> 0/1 next shot
+WL_MN13h7EA,7,skip,,crowd
+WL_MN13h7EA,8,skip,,close-ups
+WL_MN13h7EA,9,skip,,players close-up
+WL_MN13h7EA,10,skip,,bowler close-ups
+WL_MN13h7EA,11,skip,,players walking
+WL_MN13h7EA,12,skip,,end card
+YZqJsS5RMvY,0,skip,,bowler name graphic
+YZqJsS5RMvY,1,skip,,bowler at top of run
+YZqJsS5RMvY,2,wide,,ball sprays far down the leg side; umpire two-arm wide signal in next shot
+YZqJsS5RMvY,3,skip,,batter close-up then umpire wide signal
+YZqJsS5RMvY,4,skip,,batter side view / wide shot
+YZqJsS5RMvY,5,no_event,,next ball takes the wicket (celebration follows)
+YZqJsS5RMvY,6,skip,,celebration
+f9n08ulfOq0,0,boundary,four,0-0 (0) -> 4-0 (0.1); ticker 4; ball to the rope next shot
+f9n08ulfOq0,1,skip,,ball to boundary (continuation)
+f9n08ulfOq0,2,boundary,four,4-0 (0.1) -> 8-0; ticker second 4; fielder chases to rope
+f9n08ulfOq0,3,boundary,six,8-0 (0.3) -> 14-0 (0.4); ticker 6; ball into the night sky
+f9n08ulfOq0,4,skip,,ball in the air (continuation)
+f9n08ulfOq0,5,boundary,six,14-0 (0.4) -> 20-0 (0.5); ticker 6
+f9n08ulfOq0,6,skip,,ball in the air / crowd
+f9n08ulfOq0,7,no_event,,bowled: 20-0 (0.5) -> 20-1 (1.0); ticker W; stumps broken
+f9n08ulfOq0,8,skip,,bowler close-up
+f9n08ulfOq0,9,skip,,stump-cam replay
+f9n08ulfOq0,10,replay,,slow-motion replay of the wicket
+f9n08ulfOq0,11,skip,,batter close-up
+A58qnHkaPSo,0,hard_case,,delivery with score graphic; outcome not confirmable
+A58qnHkaPSo,1,skip,,bowler/batter close-up
+A58qnHkaPSo,2,wide,,delivery followed in the same shot by the umpire's two-arm wide signal
+A58qnHkaPSo,3,skip,,umpire and bowler talking
+A58qnHkaPSo,4,hard_case,,delivery; extras rise (0/9 -> 0/12 across clips) but which ball is which is unclear
+A58qnHkaPSo,5,hard_case,,delivery; outcome not confirmable
+A58qnHkaPSo,6,skip,,fielder
+jNnIDu9UJ2Q,3,hard_case,,first wide (81-2 -> 82-2) happens at the clip boundary; delivery barely visible
+jNnIDu9UJ2Q,14,wide,,82-2 -> 83-2 with balls/overs unchanged; ticker adds WD; batter leaves ball wide outside off
+jNnIDu9UJ2Q,18,wide,,83-2 -> 84-2 with balls unchanged; ticker adds WD; keeper leaps; umpire wide signal next shot
+jNnIDu9UJ2Q,34,wide,,90-2 -> 91-2 with 11.1 unchanged; ticker adds WD; keeper dives; umpire two-arm wide signal in same clip
+jNnIDu9UJ2Q,40,no_event,,91-2 (11.1) -> 92-2 (11.2): legal ball one run
+jNnIDu9UJ2Q,57,no_event,,caught behind: 93-2 (11.3) -> 93-3 (11.4); ticker W
+jNnIDu9UJ2Q,77,no_event,,no-ball: 93-3 -> 94-3
+jNnIDu9UJ2Q,80,replay,,side-on replay
+jNnIDu9UJ2Q,82,boundary,four,free hit: 94-3 (11.4) -> 98-3 (11.5); FOUR graphic; ball to the rope
+jNnIDu9UJ2Q,92,wide,,98-3 -> 99-3 with 49 balls left unchanged; extras WD 6; umpire wide signal next shot
+jNnIDu9UJ2Q,97,wide,,99-3 -> 100-3 with 49 balls left unchanged; keeper dives; umpire two-arm wide signal next shot
+jNnIDu9UJ2Q,101,replay,,side-on replay
+jNnIDu9UJ2Q,105,boundary,four,free hit: 100-3 (11.5) -> 104-3 (12.0); FOUR graphic
